@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phát Sóng Làm Sạch Loa Đẩy Nước</string>
+    <string name="hello_blank_fragment">Xin chào fragment trống</string>
+
+    <string name="upgrade_diwali_bundle">🚀 Nâng cấp Gói Diwali</string>
+    <string name="limited_time_offer">CƠ HỘI TRONG THỜI GIAN CÓ HẠN</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">Nhận phần thưởng ngay! 🔥 Đừng bỏ lỡ!</string>
+    <string name="upgrade">Nâng cấp</string>
+    <string name="maybe_later">Để sau</string>
+    <string name="text_with_the_unknown">Tin nhắn với người lạ</string>
+    <string name="horror_sounds">Âm thanh kinh dị</string>
+    <string name="eerie_ambient_noises">Tiếng động rùng rợn xung quanh</string>
+    <string name="loading">Đang tải...</string>
+    <string name="install">Cài đặt</string>
+    <string name="home">Trang chủ</string>
+    <string name="tips">Mẹo vặt</string>
+    <string name="speaker_cleaner">Làm sạch Loa</string>
+    <string name="eject_water">Đẩy Nước</string>
+
+    <string name="start">BẮT ĐẦU</string>
+    <string name="tap_to_remove_water">Nhấn để đẩy nước ra ngoài</string>
+    <string name="remove_water_desc">Đảm bảo âm lượng của bạn ở mức tối đa và đặt úp điện thoại xuống.</string>
+    <string name="cleaning_modes">Chế độ làm sạch</string>
+    <string name="auto_cleaner">Làm sạch tự động</string>
+    <string name="auto_cleaner_desc">Sử dụng tần số cụ thể</string>
+    <string name="vibrate_cleaner">Làm sạch bằng độ rung</string>
+    <string name="vibrate_cleaner_desc">Phản hồi xúc giác mạnh mẽ</string>
+    <string name="blower">Chế độ thổi khí</string>
+    <string name="blower_desc">Đẩy luồng khí liên tục</string>
+    <string name="volume_level">Mức âm lượng</string>
+    <string name="volume_hint">Đặt ở mức tối đa để có kết quả tốt nhất</string>
+    <string name="advertisement_space">Không gian quảng cáo</string>
+    <string name="ad">QC</string>
+
+    <string name="speaker_cleaner_pro">Làm sạch Loa Pro</string>
+    <string name="unlock_maximum_audio">Mở khóa hiệu suất âm thanh tối đa</string>
+    <string name="remove_all_ads">Gỡ bỏ tất cả quảng cáo</string>
+    <string name="enjoy_uninterrupted">Tận hưởng trải nghiệm làm sạch không bị gián đoạn</string>
+    <string name="powerful_cleaning_mode">Chế độ làm sạch mạnh mẽ</string>
+    <string name="deep_resonance">Cộng hưởng sâu cho bụi bẩn &amp; nước cứng đầu</string>
+    <string name="maximum_volume_boost">Tăng âm lượng tối đa</string>
+    <string name="enhance_sound_output">Tăng cường công suất âm thanh lên tới 200%</string>
+    <string name="quick_30s_clean">Làm sạch nhanh trong 30 giây</string>
+    <string name="fast_and_efficient">Chu kỳ bảo trì nhanh chóng và hiệu quả</string>
+    <string name="weekly">Hàng tuần</string>
+    <string name="monthly">Hàng tháng</string>
+    <string name="yearly">Hàng năm</string>
+    <string name="_3_day_free_trial">DÙNG THỬ MIỄN PHÍ 3 NGÀY</string>
+    <string name="start_free_trial">Bắt đầu dùng thử miễn phí</string>
+    <string name="cancel_anytime">Hủy bất cứ lúc nào. Không ràng buộc.</string>
+    <string name="joined_by_10k">Hơn 10k chuyên gia đã tham gia trong tháng này</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">Chọn ngôn ngữ</string>
+    <string name="search_language">Tìm kiếm ngôn ngữ</string>
+    <string name="confirm_selection">Xác nhận lựa chọn</string>
+    <string name="next">Tiếp theo</string>
+    <string name="trusted_by_2m_users">ĐƯỢC HƠN 2 TRIỆU NGƯỜI DÙNG TIN TƯỞNG</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">Loa</string>
+    <string name="microphone">Micro</string>
+    <string name="cleaning_tips">Mẹo làm sạch</string>
+    <string name="_2_steps_recommended">Khuyên dùng quy trình 2 bước</string>
+    <string name="turn_volume_to_maximum">Bật âm lượng lên mức tối đa</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">Bật âm lượng điện thoại lên mức tối đa, giúp quá trình làm sạch sâu và hiệu quả hơn.</string>
+    <string name="speaker_should_facing_down">Loa nên hướng xuống dưới</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">Loa điện thoại của bạn phải luôn hướng xuống dưới trong quá trình làm sạch, điều này cũng sẽ giúp đẩy từng giọt nước ra ngoài.</string>
+    <string name="clean_the_microphone_carefully">Vệ sinh Micro một cách cẩn thận</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">Bụi bẩn có thể làm tắc nghẽn micro, làm giảm hiệu suất. Sử dụng dụng cụ thổi bụi hoặc tăm để cẩn thận loại bỏ các mảnh vụn và giữ cho âm thanh luôn rõ ràng.</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">Sử dụng tăm để loại bỏ bụi bẩn một cách cẩn thận.</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">Nhẹ nhàng đưa đầu tăm vào lỗ micro, xoay nhẹ rồi kéo ra. Lặp lại cho đến khi sạch. Không đẩy quá sâu để tránh làm hỏng điện thoại. Bắt đầu ở một góc nghiêng, chỉ đưa qua phần vành trong một chút. Tránh ấn thẳng xuống vì có thể làm thủng micro. Nếu bạn cảm thấy một tiếng khấc nhẹ bên trong, nghĩa là bạn đã đưa vào quá sâu. Hãy di chuyển thật chậm rãi và cẩn thận.</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">Đẩy nước ra ngoài</string>
+    <string name="cleaning_dots">ĐANG LÀM SẠCH…</string>
+    <string name="please_wait_complete">Vui lòng đợi cho đến khi hoàn thành quá trình để có kết quả tốt hơn</string>
+    <string name="high_frequency_sound_active">SÓNG ÂM TẦN SỐ CAO ĐANG HOẠT ĐỘNG</string>
+    <string name="sponsored">ĐƯỢC TÀI TRỢ</string>
+    <string name="premium_upgrade">Nâng cấp Premium</string>
+    <string name="remove_ads">LOẠI BỎ QUẢNG CÁO</string>
+    <string name="stop_cleaning">Dừng làm sạch</string>
+    <string name="safe_to_stop">AN TOÀN ĐỂ DỪNG BẤT CỨ LÚC NÀO</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">Làm sạch thủ công</string>
+    <string name="front">Loa ngoài</string>
+    <string name="ear">Loa thoại</string>
+    <string name="hz">Hz</string>
+    <string name="frequency">TẦN SỐ</string>
+    <string name="start_cleaning">Bắt đầu làm sạch</string>
+    <string name="_0_hz">0 Hz</string>
+    <string name="_520_hz">520 Hz</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">Bình thường</string>
+    <string name="strong">Mạnh mẽ</string>
+    <string name="select_cleaning_intensity">CHỌN CƯỜNG ĐỘ LÀM SẠCH</string>
+    <string name="vibrating_high_frequency">Rung ở tần số cao để</string>
+    <string name="eject_dust_moisture">Đẩy bụi bẩn &amp; hơi ẩm ra ngoài</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">CƯỜNG ĐỘ LUỒNG KHÍ</string>
+    <string name="medium">Vừa</string>
+    <string name="low">Thấp</string>
+    <string name="med">VỪA</string>
+    <string name="high">CAO</string>
+    <string name="boost">Tăng tốc</string>
+    <string name="remove_water_dust_instantly">Loại bỏ nước &amp; bụi ngay lập tức</string>
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">Chạy 2-3 phút với các mức tần số khác nhau để đạt được kết quả mong muốn.</string>
+    <string name="pro">PRO</string>
+    <string name="_1_weekly_320_00">1 hàng tuần • 320.00 ₫</string>
+    <string name="_320_00">320.00 ₫</string>
+    <string name="week">/ TUẦN</string>
+    <string name="_1_monthly_420_00">1 hàng tháng • 420.00 ₫</string>
+    <string name="_420_00">420.00 ₫</string>
+    <string name="_12_month_1_700_00">12 tháng • 1.700.00 ₫</string>
+    <string name="_32_60">32.60 ₫</string>
+    <string name="settings">Cài đặt</string>
+    <string name="general">CÀI ĐẶT CHUNG</string>
+    <string name="english">Tiếng Anh</string>
+    <string name="rate_us">Đánh giá chúng tôi</string>
+    <string name="share_app">Chia sẻ ứng dụng</string>
+    <string name="feedback">Phản hồi</string>
+    <string name="unlock_premium">Mở khóa Premium</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">Nhận các chế độ làm sạch sâu hơn và loại bỏ tất cả quảng cáo mãi mãi.</string>
+    <string name="upgrade_now">Nâng cấp ngay</string>
+    <string name="more">THÊM</string>
+    <string name="privacy_policy">Chính sách bảo mật</string>
+    <string name="check_app_update">Kiểm tra cập nhật ứng dụng</string>
+    <string name="manage_subscription">Quản lý đăng ký</string>
+    <string name="restore_purchase">Khôi phục giao dịch mua</string>
+    <string name="test_speaker">Kiểm tra Loa</string>
+    <string name="check_your_speaker">Kiểm tra loa của bạn</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[Nhấp vào nút phát bên dưới &\nkiểm tra chất lượng loa của bạn]]></string>
+    <string name="volume_boost">Tăng âm lượng</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+    <string name="vibrating_high_frequency_clean"><![CDATA[Rung ở tần số cao để\nĐẩy bụi bẩn & hơi ẩm ra ngoài]]></string>
+    <string name="united_states">Hoa Kỳ</string>
+    <string name="clean_your_phone_instantly">Làm sạch điện thoại của bạn ngay lập tức</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">Loại bỏ bụi bẩn và nước khỏi loa bằng sóng âm tần số cao.</string>
+    <string name="onboarding_title_1">Làm sạch điện thoại ngay lập tức để có trải nghiệm nhanh hơn, mượt mà hơn</string>
+    <string name="onboarding_desc_1">Loại bỏ bụi bẩn và nước khỏi loa bằng sóng âm tần số cao.</string>
+    <string name="onboarding_title_2">Nhanh chóng loại bỏ nước và bụi cho âm thanh rõ nét</string>
+    <string name="onboarding_desc_2">Loại bỏ nước và bụi tích tụ ngay lập tức để khôi phục chất lượng âm thanh loa lớn, sắc nét và trong trẻo.</string>
+    <string name="onboarding_title_3">Mang đến trải nghiệm âm thanh đặc sắc cho điện thoại của bạn</string>
+    <string name="onboarding_desc_3">Cảm nhận từng nhịp điệu với chất lượng âm thanh trong trẻo. Thưởng thức âm nhạc sống động, cuộc gọi mượt mà và hiệu suất âm thanh nâng cao ngay trên smartphone của bạn.</string>
+    <string name="onboarding_title_4">Sử dụng tự động để làm sạch nhanh hoặc thủ công để điều chỉnh tần số</string>
+    <string name="onboarding_desc_4">Chọn làm sạch tự động để tối ưu hóa nhanh chóng, hoặc chuyển sang chế độ thủ công để tinh chỉnh tần số theo cách của riêng bạn nhằm mang lại hiệu suất âm thanh tốt hơn.</string>
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">Hoa Kỳ</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">Việt Nam</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">Hàn Quốc</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">Indonesia</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">Ấn Độ</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">Tây Ban Nha</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">Pháp</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">Đức</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">Nhật Bản</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">Đan Mạch</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">Hy Lạp</string>
+</resources>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">स्पीकर क्लीनर पानी निकालें</string>
+    <string name="hello_blank_fragment">नमस्ते ब्लैंक फ्रैगमेंट</string>
+
+    <string name="upgrade_diwali_bundle">🚀 दिवाली बंडल अपग्रेड करें</string>
+    <string name="limited_time_offer">सीमित समय का ऑफर</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">अपना इनाम अभी पाएं! 🔥 मौका न चूकें!</string>
+    <string name="upgrade">अपग्रेड करें</string>
+    <string name="maybe_later">शायद बाद में</string>
+    <string name="text_with_the_unknown">अंजान के साथ टेक्स्ट</string>
+    <string name="horror_sounds">डरावनी आवाज़ें</string>
+    <string name="eerie_ambient_noises">भयावह परिवेशी शोर</string>
+    <string name="loading">लोड हो रहा है...</string>
+    <string name="install">इंस्टॉल करें</string>
+    <string name="home">होम</string>
+    <string name="tips">टिप्स</string>
+    <string name="speaker_cleaner">स्पीकर क्लीनर</string>
+    <string name="eject_water">पानी निकालें</string>
+
+    <string name="start">शुरू करें</string>
+    <string name="tap_to_remove_water">पानी निकालने के लिए टैप करें</string>
+    <string name="remove_water_desc">सुनिश्चित करें कि आपका वॉल्यूम अधिकतम पर है और फोन को स्क्रीन के बल नीचे रखें।</string>
+    <string name="cleaning_modes">क्लीनिंग मोड्स</string>
+    <string name="auto_cleaner">ऑटो क्लीनर</string>
+    <string name="auto_cleaner_desc">विशेष फ्रीक्वेंसी का उपयोग करता है</string>
+    <string name="vibrate_cleaner">वाइब्रेट क्लीनर</string>
+    <string name="vibrate_cleaner_desc">मजबूत हैप्टिक फीडबैक</string>
+    <string name="blower">ब्लोअर</string>
+    <string name="blower_desc">लगातार हवा का दबाव</string>
+    <string name="volume_level">वॉल्यूम का स्तर</string>
+    <string name="volume_hint">सर्वोत्तम परिणामों के लिए अधिकतम सेट करें</string>
+    <string name="advertisement_space">विज्ञापन स्थान</string>
+    <string name="ad">विज्ञापन</string>
+
+    <string name="speaker_cleaner_pro">स्पीकर क्लीनर प्रो</string>
+    <string name="unlock_maximum_audio">अधिकतम ऑडियो परफॉर्मेंस अनलॉक करें</string>
+    <string name="remove_all_ads">सभी विज्ञापन हटाएं</string>
+    <string name="enjoy_uninterrupted">निर्बाध क्लीनिंग अनुभव का आनंद लें</string>
+    <string name="powerful_cleaning_mode">पावरफुल क्लीनिंग मोड</string>
+    <string name="deep_resonance">जिद्दी धूल और पानी के लिए गहरी गूंज</string>
+    <string name="maximum_volume_boost">अधिकतम वॉल्यूम बूस्ट</string>
+    <string name="enhance_sound_output">ध्वनि आउटपुट को 200% तक बढ़ाएं</string>
+    <string name="quick_30s_clean">त्वरित 30 सेकंड क्लीन</string>
+    <string name="fast_and_efficient">तेज और कुशल रखरखाव चक्र</string>
+    <string name="weekly">साप्ताहिक</string>
+    <string name="monthly">मासिक</string>
+    <string name="yearly">वार्षिक</string>
+    <string name="_3_day_free_trial">3 दिनों का फ्री ट्रायल</string>
+    <string name="start_free_trial">फ्री ट्रायल शुरू करें</string>
+    <string name="cancel_anytime">किसी भी समय रद्द करें। कोई प्रतिबद्धता नहीं।</string>
+    <string name="joined_by_10k">इस महीने 10 हजार+ पेशेवर शामिल हुए</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">भाषा चुनें</string>
+    <string name="search_language">भाषा खोजें</string>
+    <string name="confirm_selection">चयन की पुष्टि करें</string>
+    <string name="next">आगे</string>
+    <string name="trusted_by_2m_users">20 लाख+ उपयोगकर्ताओं द्वारा भरोसा किया गया</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">स्पीकर</string>
+    <string name="microphone">माइक्रोफोन</string>
+    <string name="cleaning_tips">क्लीनिंग टिप्स</string>
+    <string name="_2_steps_recommended">2 चरण अनुशंसित हैं</string>
+    <string name="turn_volume_to_maximum">वॉल्यूम को अधिकतम पर करें</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">अपने फोन के वॉल्यूम को अधिकतम पर करें, जिससे प्रभावी ढंग से सफाई करने में मदद मिलती है।</string>
+    <string name="speaker_should_facing_down">स्पीकर का हिस्सा नीचे की ओर होना चाहिए</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">सफाई प्रक्रिया के दौरान आपके फोन का स्पीकर हमेशा नीचे की ओर होना चाहिए, इससे पानी की हर एक बूंद को बाहर निकालने में मदद मिलेगी।</string>
+    <string name="clean_the_microphone_carefully">माइक्रोफोन को सावधानी से साफ करें</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">गंदगी और धूल माइक्रोफोन को बंद कर सकते हैं, जिससे परफॉर्मेंस कम हो जाती है। कचरे को सावधानी से हटाने और ऑडियो को साफ रखने के लिए डस्ट ब्लोअर या टूथपिक का उपयोग करें।</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">धूल या गंदगी को सावधानी से हटाने के लिए टूथपिक का उपयोग करें।</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">माइक्रोफोन के छेद में टूथपिक की नोक को धीरे से डालें, इसे हल्का सा घुमाएं और बाहर खींचें। साफ होने तक दोहराएं। अपने फोन को नुकसान से बचाने के लिए बहुत गहरा न धकेलें। एक कोण (एंगल) से शुरू करें, बस अंदरूनी किनारे के पास डालें। सीधे नीचे दबाने से बचें, क्योंकि यह माइक्रोफोन को पंचर कर सकता है। यदि आपको झटका महसूस हो, तो आप बहुत दूर चले गए हैं। धीरे-धीरे और सावधानी से काम करें।</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">पानी निकालना</string>
+    <string name="cleaning_dots">सफाई जारी है…</string>
+    <string name="please_wait_complete">बेहतर परिणाम के लिए कृपया प्रक्रिया पूरी होने तक प्रतीक्षा करें</string>
+    <string name="high_frequency_sound_active">हाई फ्रीक्वेंसी साउंड एक्टिव है</string>
+    <string name="sponsored">प्रायोजित</string>
+    <string name="premium_upgrade">प्रीमियम अपग्रेड</string>
+    <string name="remove_ads">विज्ञापन हटाएं</string>
+    <string name="stop_cleaning">क्लीनिंग रोकें</string>
+    <string name="safe_to_stop">किसी भी समय रोकना सुरक्षित है</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">मैनुअल क्लीनर</string>
+    <string name="front">फ्रंट</string>
+    <string name="ear">ईयरपीस</string>
+    <string name="hz">हर्ट्ज</string>
+    <string name="frequency">फ्रीक्वेंसी</string>
+    <string name="start_cleaning">क्लीनिंग शुरू करें</string>
+    <string name="_0_hz">0 हर्ट्ज</string>
+    <string name="_520_hz">520 हर्ट्ज</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">सामान्य</string>
+    <string name="strong">मजबूत</string>
+    <string name="select_cleaning_intensity">क्लीनिंग तीव्रता चुनें</string>
+    <string name="vibrating_high_frequency">हाई फ्रीक्वेंसी पर वाइब्रेट हो रहा है ताकि</string>
+    <string name="eject_dust_moisture">धूल और नमी बाहर निकाली जा सके</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">हवा के प्रवाह की तीव्रता</string>
+    <string name="medium">मध्यम</string>
+    <string name="low">कम</string>
+    <string name="med">मध्यम</string>
+    <string name="high">उच्च</string>
+    <string name="boost">बूस्ट</string>
+    <string name="remove_water_dust_instantly">पानी और धूल तुरंत हटाएं</string>
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">वांछित परिणाम प्राप्त करने के लिए अलग-अलग फ्रीक्वेंसी स्तरों के साथ 2-3 मिनट चलाएं।</string>
+    <string name="pro">प्रो</string>
+    <string name="_1_weekly_320_00">1 साप्ताहिक • ₹320.00</string>
+    <string name="_320_00">₹320.00</string>
+    <string name="week">/ सप्ताह</string>
+    <string name="_1_monthly_420_00">1 मासिक • ₹420.00</string>
+    <string name="_420_00">₹420.00</string>
+    <string name="_12_month_1_700_00">12 महीने • ₹1,700.00</string>
+    <string name="_32_60">₹32.60</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="general">सामान्य</string>
+    <string name="english">अंग्रेज़ी</string>
+    <string name="rate_us">हमें रेट करें</string>
+    <string name="share_app">Share app</string>
+    <string name="feedback">फीडबैक</string>
+    <string name="unlock_premium">प्रीमियम अनलॉक करें</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">गहरी क्लीनिंग मोड्स पाएं और हमेशा के लिए सभी विज्ञापनों को हटाएं।</string>
+    <string name="upgrade_now">अभी अपग्रेड करें</string>
+    <string name="more">अधिक</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="check_app_update">ऐप अपडेट की जांच करें</string>
+    <string name="manage_subscription">सब्स्क्रिप्शन प्रबंधित करें</string>
+    <string name="restore_purchase">परचेज रीस्टोर करें</string>
+    <string name="test_speaker">स्पीकर टेस्ट करें</string>
+    <string name="check_your_speaker">अपने स्पीकर की जांच करें</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[नीचे दिए गए प्ले बटन पर क्लिक करें और\nअपने स्पीकर की क्वालिटी जांचें]]></string>
+    <string name="volume_boost">वॉल्यूम बूस्ट</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+    <string name="vibrating_high_frequency_clean"><![CDATA[धूल और नमी बाहर निकालने के लिए\nहाई फ्रीक्वेंसी पर वाइब्रेशन जारी है]]></string>
+    <string name="united_states">संयुक्त राज्य अमेरिका</string>
+    <string name="clean_your_phone_instantly">अपने फोन को तुरंत साफ करें</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">हाई-फ्रीक्वेंसी ध्वनि तरंगों के साथ अपने स्पीकर से धूल और पानी निकालें।</string>
+    <string name="onboarding_title_1">तेज और स्मूथ अनुभव के लिए अपने फोन को तुरंत साफ करें</string>
+    <string name="onboarding_desc_1">हाई-फ्रीक्वेंसी ध्वनि तरंगों के साथ अपने स्पीकर से धूल और पानी निकालें।</string>
+    <string name="onboarding_title_2">साफ आवाज के लिए पानी और धूल जल्दी हटाएं</string>
+    <string name="onboarding_desc_2">तेज, क्रिस्प और क्रिस्टल-क्लियर स्पीकर साउंड क्वालिटी को बहाल करने के लिए फंसे हुए पानी और धूल को तुरंत हटाएं।</string>
+    <string name="onboarding_title_3">आपके फोन को एक असाधारण ऑडियो अनुभव प्रदान करना</string>
+    <string name="onboarding_desc_3">क्रिस्टल-क्लियर ध्वनि गुणवत्ता के साथ हर बीट को महसूस करें। सीधे अपने स्मार्टफोन से इमर्सिव म्यूजिक, स्मूथ कॉल्स और बेहतर ऑडियो परफॉर्मेंस का आनंद लें।</string>
+    <string name="onboarding_title_4">त्वरित सफाई के लिए ऑटो का उपयोग करें या फ्रीक्वेंसी सेट करने के लिए मैनुअल चुनें</string>
+    <string name="onboarding_desc_4">फास्ट ऑप्टिमाइजेशन के लिए ऑटोमैटिक क्लीनिंग चुनें, या बेहतर साउंड परफॉर्मेंस के लिए फ्रीक्वेंसी को अपने तरीके से सेट करने के लिए मैनुअल मोड पर स्विच करें।</string>
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">संयुक्त राज्य अमेरिका</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">वियतनाम</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">दक्षिण कोरिया</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">इंडोनेशिया</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">भारत</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">स्पेन</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">फ्रांस</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">जर्मनी</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">जापान</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">डेनमार्क</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">ग्रीस</string>
+</resources>

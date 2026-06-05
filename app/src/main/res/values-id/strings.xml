@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pembersih Speaker Keluarkan Air</string>
+    <string name="hello_blank_fragment">Halo fragmen kosong</string>
+
+    <string name="upgrade_diwali_bundle">🚀 Upgrade Bundel Diwali</string>
+    <string name="limited_time_offer">PENAWARAN TERBATAS</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">Klaim hadiah Anda sekarang! 🔥 Jangan sampai ketinggalan!</string>
+    <string name="upgrade">Upgrade</string>
+    <string name="maybe_later">Mungkin Nanti</string>
+    <string name="text_with_the_unknown">Teks dengan hal tak dikenal</string>
+    <string name="horror_sounds">Suara Horor</string>
+    <string name="eerie_ambient_noises">Suara latar mencekam</string>
+    <string name="loading">Memuat...</string>
+    <string name="install">Instal</string>
+    <string name="home">Beranda</string>
+    <string name="tips">Tips</string>
+    <string name="speaker_cleaner">Pembersih Speaker</string>
+    <string name="eject_water">Keluarkan Air</string>
+
+    <string name="start">MULAI</string>
+    <string name="tap_to_remove_water">Ketuk untuk Mengeluarkan Air</string>
+    <string name="remove_water_desc">Pastikan volume Anda maksimal dan letakkan ponsel menghadap ke bawah.</string>
+    <string name="cleaning_modes">Mode Pembersihan</string>
+    <string name="auto_cleaner">Pembersih Otomatis</string>
+    <string name="auto_cleaner_desc">Menggunakan frekuensi khusus</string>
+    <string name="vibrate_cleaner">Pembersih Getar</string>
+    <string name="vibrate_cleaner_desc">Umpan balik haptik kuat</string>
+    <string name="blower">Blower</string>
+    <string name="blower_desc">Dorongan udara terus menerus</string>
+    <string name="volume_level">Tingkat Volume</string>
+    <string name="volume_hint">Atur ke maksimal untuk hasil terbaik</string>
+    <string name="advertisement_space">Ruang Iklan</string>
+    <string name="ad">IKLAN</string>
+
+    <string name="speaker_cleaner_pro">Pembersih Speaker Pro</string>
+    <string name="unlock_maximum_audio">Buka performa audio maksimal</string>
+    <string name="remove_all_ads">Hapus Semua Iklan</string>
+    <string name="enjoy_uninterrupted">Nikmati pengalaman pembersihan tanpa gangguan</string>
+    <string name="powerful_cleaning_mode">Mode Pembersihan Kuat</string>
+    <string name="deep_resonance">Resonansi dalam untuk debu &amp; air membandel</string>
+    <string name="maximum_volume_boost">Penguat Volume Maksimal</string>
+    <string name="enhance_sound_output">Tingkatkan output suara hingga 200%</string>
+    <string name="quick_30s_clean">Pembersihan Cepat 30 detik</string>
+    <string name="fast_and_efficient">Siklus perawatan cepat dan efisien</string>
+    <string name="weekly">Mingguan</string>
+    <string name="monthly">Bulanan</string>
+    <string name="yearly">Tahunan</string>
+    <string name="_3_day_free_trial">GRATIS UCOBA 3 HARI</string>
+    <string name="start_free_trial">Mulai Uji Coba Gratis</string>
+    <string name="cancel_anytime">Batalkan kapan saja. Tanpa komitmen.</string>
+    <string name="joined_by_10k">Lebih dari 10 ribu profesional bergabung bulan ini</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">Pilih Bahasa</string>
+    <string name="search_language">Cari bahasa</string>
+    <string name="confirm_selection">Konfirmasi Pilihan</string>
+    <string name="next">Berikutnya</string>
+    <string name="trusted_by_2m_users">DIPERCAYA OLEH 2 JUTA+ PENGGUNA</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">Speaker</string>
+    <string name="microphone">Mikrofon</string>
+    <string name="cleaning_tips">Tips Pembersihan</string>
+    <string name="_2_steps_recommended">Disarankan 2 langkah</string>
+    <string name="turn_volume_to_maximum">Ubah volume ke maksimal</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">Ubah volume ponsel Anda ke maksimal, yang membantu membersihkan secara mendalam dan efektif.</string>
+    <string name="speaker_should_facing_down">Speaker harus menghadap ke bawah</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">Speaker ponsel Anda harus selalu menghadap ke bawah selama proses pembersihan, ini juga akan membantu mengeluarkan setiap tetes air.</string>
+    <string name="clean_the_microphone_carefully">Bersihkan Mikrofon dengan hati-hati</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">Kotoran dan debu dapat menyumbat mikrofon, mengurangi performa. Gunakan blower debu atau tusuk gigi untuk membersihkan kotoran dengan hati-hati agar audio tetap jernih.</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">Gunakan tusuk gigi untuk membersihkan debu atau kotoran dengan hati-hati.</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">Masukkan ujung tusuk gigi secara perlahan ke dalam lubang mikrofon, putar sedikit, lalu tarik keluar. Ulangi sampai bersih. Jangan mendorong terlalu dalam untuk menghindari kerusakan pada ponsel Anda. Mulailah dari sudut miring, masukkan sedikit melewati pinggiran dalam. Hindari menekan lurus ke bawah karena dapat menusuk mikrofon. Jika Anda merasakan hentakan, Anda sudah mendorong terlalu jauh. Lakukan dengan perlahan dan hati-hati.</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">Pembersihan Air</string>
+    <string name="cleaning_dots">MEMBERSIHKAN…</string>
+    <string name="please_wait_complete">Harap tunggu hingga proses selesai untuk hasil yang lebih baik</string>
+    <string name="high_frequency_sound_active">SUARA FREKUENSI TINGGI AKTIF</string>
+    <string name="sponsored">SPONSOR</string>
+    <string name="premium_upgrade">Upgrade Premium</string>
+    <string name="remove_ads">HAPUS IKLAN</string>
+    <string name="stop_cleaning">Hentikan Pembersihan</string>
+    <string name="safe_to_stop">AMAN UNTUK DIHENTIKAN KAPAN SAJA</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">Pembersih manual</string>
+    <string name="front">Depan</string>
+    <string name="ear">Earpiece</string>
+    <string name="hz">Hz</string>
+    <string name="frequency">FRECUENCIA</string>
+    <string name="start_cleaning">Mulai Pembersihan</string>
+    <string name="_0_hz">0 Hz</string>
+    <string name="_520_hz">520 Hz</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">Normal</string>
+    <string name="strong">Kuat</string>
+    <string name="select_cleaning_intensity">PILIH INTENSITAS PEMBERSIHAN</string>
+    <string name="vibrating_high_frequency">Bergetar pada frekuensi tinggi untuk</string>
+    <string name="eject_dust_moisture">Mengeluarkan debu &amp; kelembapan</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">INTENSITAS ALIRAN UDARA</string>
+    <string name="medium">Sedang</string>
+    <string name="low">Rendah</string>
+    <string name="med">SEDANG</string>
+    <string name="high">TINGGI</string>
+    <string name="boost">Boost</string>
+    <string name="remove_water_dust_instantly">Keluarkan air &amp; debu seketika</string>
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">Jalankan selama 2-3 menit dengan tingkat frekuensi berbeda untuk mendapatkan hasil yang diinginkan.</string>
+    <string name="pro">PRO</string>
+    <string name="_1_weekly_320_00">1 mingguan • Rp3.200</string>
+    <string name="_320_00">Rp3.200</string>
+    <string name="week">/ MINGGU</string>
+    <string name="_1_monthly_420_00">1 bulanan • Rp4.200</string>
+    <string name="_420_00">Rp4.200</string>
+    <string name="_12_month_1_700_00">12 bulan • Rp17.000</string>
+    <string name="_32_60">Rp320</string>
+    <string name="settings">Pengaturan</string>
+    <string name="general">UMUM</string>
+    <string name="english">Inggris</string>
+    <string name="rate_us">Beri nilai kami</string>
+    <string name="share_app">Bagikan aplikasi</string>
+    <string name="feedback">Umpan Balik</string>
+    <string name="unlock_premium">Buka Premium</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">Dapatkan mode pembersihan yang lebih dalam dan hapus semua iklan selamanya.</string>
+    <string name="upgrade_now">Upgrade Sekarang</string>
+    <string name="more">LAINNYA</string>
+    <string name="privacy_policy">Kebijakan Privasi</string>
+    <string name="check_app_update">Periksa pembaruan aplikasi</string>
+    <string name="manage_subscription">Kelola langganan</string>
+    <string name="restore_purchase">Pulihkan pembelian</string>
+    <string name="test_speaker">Uji Speaker</string>
+    <string name="check_your_speaker">Periksa speaker Anda</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[Klik tombol putar di bawah &\nperiksa kualitas speaker Anda]]></string>
+    <string name="volume_boost">Penguat Volume</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+    <string name="vibrating_high_frequency_clean"><![CDATA[Bergetar pada frekuensi tinggi untuk\nMengeluarkan debu & kelembapan]]></string>
+    <string name="united_states">Amerika Serikat</string>
+    <string name="clean_your_phone_instantly">Bersihkan ponsel Anda seketika</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">Keluarkan debu dan air dari speaker Anda dengan gelombang suara frekuensi tinggi.</string>
+    <string name="onboarding_title_1">Bersihkan ponsel Anda seketika untuk pengalaman yang lebih cepat dan lancar</string>
+    <string name="onboarding_desc_1">Keluarkan debu dan air dari speaker Anda dengan gelombang suara frekuensi tinggi.</string>
+    <string name="onboarding_title_2">Keluarkan air dan debu dengan cepat untuk suara jernih</string>
+    <string name="onboarding_desc_2">Keluarkan air dan debu yang terperangkap seketika untuk memulihkan kualitas suara speaker yang keras, garing, dan jernih.</string>
+    <string name="onboarding_title_3">Menghadirkan pengalaman audio yang luar biasa ke ponsel Anda</string>
+    <string name="onboarding_desc_3">Rasakan setiap ketukan dengan kualitas suara jernih. Nikmati musik yang imersif, panggilan lancar, dan performa audio yang ditingkatkan langsung dari smartphone Anda.</string>
+    <string name="onboarding_title_4">Gunakan otomatis untuk pembersihan cepat atau manual untuk menyesuaikan frekuensi</string>
+    <string name="onboarding_desc_4">Pilih pembersihan otomatis untuk optimalisasi cepat, atau beralih ke mode manual untuk menyesuaikan frekuensi sesuai keinginan Anda demi performa suara yang lebih baik.</string>
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">Amerika Serikat</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">Vietnam</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">Korea Selatan</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">Indonesia</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">India</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">Spanyol</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">Prancis</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">Jerman</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">Jepang</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">Danimarka</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">Yunani</string>
+</resources>

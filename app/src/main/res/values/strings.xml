@@ -1,0 +1,186 @@
+<resources>
+    <string name="app_name">Speaker Cleaner Eject Water</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="upgrade_diwali_bundle">🚀 Upgrade Diwali Bundle</string>
+    <string name="limited_time_offer">LIMITED TIME OFFER</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">Claim your reward now! 🔥 Don\'t miss out!</string>
+    <string name="upgrade">Upgrade</string>
+    <string name="maybe_later">Maybe Later</string>
+    <string name="text_with_the_unknown">Text with the unknown</string>
+    <string name="horror_sounds">Horror Sounds</string>
+    <string name="eerie_ambient_noises">Eerie ambient noises</string>
+    <string name="loading">Loading...</string>
+    <string name="install">Install</string>
+    <string name="home">Home</string>
+    <string name="tips">Tips</string>
+    <string name="speaker_cleaner">Speaker Cleaner</string>
+    <string name="eject_water">Eject Water</string>
+
+    <string name="start">START</string>
+    <string name="tap_to_remove_water">Tap to Remove Water</string>
+    <string name="remove_water_desc">Ensure your volume is at maximum and place phone face down.</string>
+    <string name="cleaning_modes">Cleaning Modes</string>
+    <string name="auto_cleaner">Auto Cleaner</string>
+    <string name="auto_cleaner_desc">Uses specific frequencies</string>
+    <string name="vibrate_cleaner">Vibrate Cleaner</string>
+    <string name="vibrate_cleaner_desc">Strong haptic feedback</string>
+    <string name="blower">Blower</string>
+    <string name="blower_desc">Continuous air push</string>
+    <string name="volume_level">Volume Level</string>
+    <string name="volume_hint">Set maximum for best results</string>
+    <string name="advertisement_space">Advertisement Space</string>
+    <string name="ad">AD</string>
+
+    <string name="speaker_cleaner_pro">Speaker Cleaner Pro</string>
+    <string name="unlock_maximum_audio">Unlock maximum audio performance</string>
+    <string name="remove_all_ads">Remove All Ads</string>
+    <string name="enjoy_uninterrupted">Enjoy an uninterrupted cleaning experience</string>
+    <string name="powerful_cleaning_mode">Powerful Cleaning Mode</string>
+    <string name="deep_resonance">Deep resonance for stubborn dust &amp; water</string>
+    <string name="maximum_volume_boost">Maximum Volume Boost</string>
+    <string name="enhance_sound_output">Enhance sound output by up to 200%</string>
+    <string name="quick_30s_clean">Quick 30s Clean</string>
+    <string name="fast_and_efficient">Fast and efficient maintenance cycle</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="yearly">Yearly</string>
+    <string name="_3_day_free_trial">3 DAY FREE TRIAL</string>
+    <string name="start_free_trial">Start Free Trial</string>
+    <string name="cancel_anytime">Cancel anytime. No commitment.</string>
+    <string name="joined_by_10k">Joined by 10k+ professionals this month</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">Choose Language</string>
+    <string name="search_language">Search language</string>
+    <string name="confirm_selection">Confirm Selection</string>
+    <string name="next">Next</string>
+    <string name="trusted_by_2m_users">TRUSTED BY 2M+ USERS</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">Speaker</string>
+    <string name="microphone">Microphone</string>
+    <string name="cleaning_tips">Cleaning Tips</string>
+    <string name="_2_steps_recommended">2 steps recommended</string>
+    <string name="turn_volume_to_maximum">Turn volume to maximum</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">Turn the volume of your phone to maximum, which helps to clean and effectively.</string>
+    <string name="speaker_should_facing_down">Speaker should facing down</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">Your phone speaker should always be facing down while cleaning process, this will also help to detect every single water drops.</string>
+    <string name="clean_the_microphone_carefully">Clean the Microphone carefully</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">Dirt and dust can clog the microphone, reducing performance. Use a dust blower or a toothpick to carefully remove debris and keep audio clear.</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">Use a toothpick to remove dust or dirt carefully.</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">Gently insert the tip of a toothpick into the microphone hole, twist it lightly, and pull it out. Repeat until clean. Do not push too deep to avoid damage your phone. Start at an angle, inserting just past the inner rim. Avoid pressing straight down, as it can puncture the microphone. If you feel a pop, you\'ve gone too far. Move slowly and carefully.</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">Water Removal</string>
+    <string name="cleaning_dots">CLEANING…</string>
+    <string name="please_wait_complete">Please wait until complete the process for a better result</string>
+    <string name="high_frequency_sound_active">HIGH FREQUENCY SOUND ACTIVE</string>
+    <string name="sponsored">SPONSORED</string>
+    <string name="premium_upgrade">Premium Upgrade</string>
+    <string name="remove_ads">REMOVE ADS</string>
+    <string name="stop_cleaning">Stop Cleaning</string>
+    <string name="safe_to_stop">SAFE TO STOP ANYTIME</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">Manual cleaner</string>
+    <string name="front">Front</string>
+    <string name="ear">Ear</string>
+    <string name="hz">Hz</string>
+    <string name="frequency">FREQUENCY</string>
+    <string name="start_cleaning">Start Cleaning</string>
+    <string name="_0_hz">0 Hz</string>
+    <string name="_520_hz">520 Hz</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">Normal</string>
+    <string name="strong">Strong</string>
+    <string name="select_cleaning_intensity">SELECT CLEANING INTENSITY</string>
+    <string name="vibrating_high_frequency">Vibrating at high frequency to</string>
+    <string name="eject_dust_moisture">Eject dust &amp; moisture</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">AIRFLOW INTENSITY</string>
+    <string name="medium">Medium</string>
+    <string name="low">Low</string>
+    <string name="med">MED</string>
+    <string name="high">HIGH</string>
+    <string name="boost">Boost</string>
+    <string name="remove_water_dust_instantly">Remove water &amp; dust instantly</string>
+
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">Run 2-3 minutes with different frequency levels to get desired result.</string>
+    <string name="pro">PRO</string>
+    <string name="_1_weekly_320_00">1 weekly • ₹320.00</string>
+    <string name="_320_00">₹320.00</string>
+    <string name="week">/ WEEK</string>
+    <string name="_1_monthly_420_00">1 monthly • ₹420.00</string>
+    <string name="_420_00">₹420.00</string>
+    <string name="_12_month_1_700_00">12 month • ₹1,700.00</string>
+    <string name="_32_60">₹32.60</string>
+    <string name="settings">Settings</string>
+    <string name="general">GENERAL</string>
+    <string name="english">English</string>
+    <string name="rate_us">Rate us</string>
+    <string name="share_app">Share app</string>
+    <string name="feedback">Feedback</string>
+    <string name="unlock_premium">Unlock Premium</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">Get deeper cleaning modes and remove all ads forever.</string>
+    <string name="upgrade_now">Upgrade Now</string>
+    <string name="more">MORE</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="check_app_update">Check app update</string>
+    <string name="manage_subscription">Manage subscription</string>
+    <string name="restore_purchase">Restore purchase</string>
+    <string name="test_speaker">Test Speaker</string>
+    <string name="check_your_speaker">Check your speaker</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[Click on below play button &\ncheck your speaker quality]]></string>
+    <string name="volume_boost">Volume Boost</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+<!--    <string name="vibrating_at_high_frequency_to_neject_dust_amp_moisture"><![CDATA[Vibrating at high frequency to \nEject dust & moisture]]></string>-->
+    <string name="vibrating_high_frequency_clean">Vibrating at high frequency to \nEject dust &amp; moisture</string>
+    <string name="united_states">United States</string>
+    <string name="clean_your_phone_instantly">Clean your phone instantly</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">Remove dust and water from your speakers with high-frequency sound waves.</string>
+    <string name="onboarding_title_1">Clean your phone instantly for a faster , smoother experience</string>
+    <string name="onboarding_desc_1">Remove dust and water from your speakers with high-frequency sound waves.</string>
+    <string name="onboarding_title_2">Quickly remove water and dust for clear sound</string>
+    <string name="onboarding_desc_2">Remove trapped water and dust instantly to restore loud, crisp, and crystal-clear speaker sound quality.</string>
+    <string name="onboarding_title_3">Delivering an exceptional audio experience to your phone</string>
+    <string name="onboarding_desc_3">Feel every beat with crystal-clear sound quality. Enjoy immersive music, smooth calls, and enhanced audio performance right from your smartphone.</string>
+    <string name="onboarding_title_4">Use auto for quick cleaning or manual to adjust frequency</string>
+    <string name="onboarding_desc_4">Choose automatic cleaning for fast optimization, or switch to manual mode to fine-tune the frequency your way for better sound performance.</string>
+
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">United States</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">Vietnam</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">Korea</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">Indonesia</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">India</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">Spain</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">France</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">Germany</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">Japan</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">Denmark</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">Greece</string>
+
+</resources>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_afterlogin"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/tipsFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.TipsFragment"
+        android:label="fragment_tips"
+        tools:layout="@layout/fragment_tips" />
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.SettingsFragment"
+        android:label="fragment_settings"
+        tools:layout="@layout/fragment_settings" />
+    <fragment
+        android:id="@+id/premiumFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.PremiumFragment"
+        android:label="fragment_premium"
+        tools:layout="@layout/fragment_premium" />
+    <fragment
+        android:id="@+id/manualCleanerFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.ManualCleanerFragment"
+        android:label="ManualCleanerFragment" />
+    <fragment
+        android:id="@+id/waterRemovalFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.WaterRemovalFragment"
+        android:label="WaterRemovalFragment" />
+    <fragment
+        android:id="@+id/blowerFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.BlowerFragment"
+        android:label="fragment_blower"
+        tools:layout="@layout/fragment_blower" />
+    <fragment
+        android:id="@+id/vibrateCleanerFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.VibrateCleanerFragment"
+        android:label="fragment_vibrate_cleaner"
+        tools:layout="@layout/fragment_vibrate_cleaner">
+        <action
+            android:id="@+id/action_vibrateCleanerFragment_to_testSpeakerFragment"
+            app:destination="@id/testSpeakerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.prelogin.LanguageFragment"
+        android:label="fragment_language"
+        tools:layout="@layout/fragment_language" />
+
+    <action
+        android:id="@+id/action_global_to_waterRemovalFragment"
+        app:destination="@id/waterRemovalFragment" />
+
+    <action
+        android:id="@+id/action_global_to_manualCleanerFragment"
+        app:destination="@id/manualCleanerFragment" />
+
+    <action
+        android:id="@+id/action_global_to_vibrateCleanerFragment"
+        app:destination="@id/vibrateCleanerFragment"
+        />
+
+    <action
+        android:id="@+id/action_global_to_blowerFragment"
+        app:destination="@id/blowerFragment"
+
+        />
+
+    <action
+        android:id="@+id/action_global_to_languageFragment"
+        app:destination="@id/languageFragment"
+        />
+
+    <fragment
+        android:id="@+id/testSpeakerFragment"
+        android:name="com.futurecode.speakercleanerejectwater.ui.afterlogin.TestSpeakerFragment"
+        android:label="TestSpeakerFragment" />
+
+
+</navigation>

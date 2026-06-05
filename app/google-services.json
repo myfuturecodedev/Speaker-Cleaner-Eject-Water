@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "999017333572",
+    "project_id": "speaker-cleaner-2026",
+    "storage_bucket": "speaker-cleaner-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999017333572:android:9fc0ad470521f7f46f4d11",
+        "android_client_info": {
+          "package_name": "com.futurecode.speakercleanerejectwater"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCi-tHaqpuhOiOvuF1hR6UyigDxrFUfeOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

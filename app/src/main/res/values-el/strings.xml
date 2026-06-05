@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Καθαρισμός Ηχείου Διώξτε το Νερό</string>
+    <string name="hello_blank_fragment">Γεια σου κενό fragment</string>
+
+    <string name="upgrade_diwali_bundle">🚀 Αναβάθμιση Πακέτου Diwali</string>
+    <string name="limited_time_offer">ΠΡΟΣΦΟΡΑ ΓΙΑ ΠΕΡΙΟΡΙΣΜΕΝΟ ΧΡΟΝΟ</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">Διεκδικήστε την ανταμοιβή σας τώρα! 🔥 Μην τη χάσετε!</string>
+    <string name="upgrade">Αναβάθμιση</string>
+    <string name="maybe_later">Ίσως αργότερα</string>
+    <string name="text_with_the_unknown">Μήνυμα με το άγνωστο</string>
+    <string name="horror_sounds">Ήχοι Τρόμου</string>
+    <string name="eerie_ambient_noises">Ανατριχιαστικοί ήχοι περιβάλλοντος</string>
+    <string name="loading">Φόρτωση...</string>
+    <string name="install">Εγκατάσταση</string>
+    <string name="home">Αρχική</string>
+    <string name="tips">Συμβουλές</string>
+    <string name="speaker_cleaner">Καθαρισμός Ηχείου</string>
+    <string name="eject_water">Αποβολή Νερού</string>
+
+    <string name="start">ΕΚΚΙΝΗΣΗ</string>
+    <string name="tap_to_remove_water">Πατήστε για Αφαίρεση Νερού</string>
+    <string name="remove_water_desc">Βεβαιωθείτε ότι η ένταση είναι στο μέγιστο και τοποθετήστε το τηλέφωνο με την οθόνη προς τα κάτω.</string>
+    <string name="cleaning_modes">Λειτουργίες Καθαρισμού</string>
+    <string name="auto_cleaner">Αυτόματος Καθαρισμός</string>
+    <string name="auto_cleaner_desc">Χρησιμοποιεί συγκεκριμένες συχνότητες</string>
+    <string name="vibrate_cleaner">Καθαρισμός με Δόνηση</string>
+    <string name="vibrate_cleaner_desc">Ισχυρή απτική ανάδραση</string>
+    <string name="blower">Φυσητήρας</string>
+    <string name="blower_desc">Συνεχής ώθηση αέρα</string>
+    <string name="volume_level">Επίπεδο Έντασης</string>
+    <string name="volume_hint">Ρυθμίστε στο μέγιστο για καλύτερα αποτελέσματα</string>
+    <string name="advertisement_space">Χώρος Διαφήμισης</string>
+    <string name="ad">ΔΙΑΦΗΜΙΣΗ</string>
+
+    <string name="speaker_cleaner_pro">Speaker Cleaner Pro</string>
+    <string name="unlock_maximum_audio">Ξεκλειδώστε τη μέγιστη απόδοση ήχου</string>
+    <string name="remove_all_ads">Αφαίρεση Όλων των Διαφημίσεων</string>
+    <string name="enjoy_uninterrupted">Απολαύστε μια εμπειρία καθαρισμού χωρίς διακοπές</string>
+    <string name="powerful_cleaning_mode">Ισχυρή Λειτουργία Καθαρισμού</string>
+    <string name="deep_resonance">Βαθύς συντονισμός για επίμονη σκόνη και νερό</string>
+    <string name="maximum_volume_boost">Μέγιστη Ενίσχυση Έντασης</string>
+    <string name="enhance_sound_output">Βελτιώστε την έξοδο ήχου έως και 200%</string>
+    <string name="quick_30s_clean">Γρήρος Καθαρισμός 30 δευτ.</string>
+    <string name="fast_and_efficient">Γρήγορος και αποτελεσματικός κύκλος συντήρησης</string>
+    <string name="weekly">Εβδομαδιαία</string>
+    <string name="monthly">Μηνιαία</string>
+    <string name="yearly">Ετήσια</string>
+    <string name="_3_day_free_trial">3 ΗΜΕΡΕΣ ΔΩΡΕΑΝ ΔΟΚΙΜΗ</string>
+    <string name="start_free_trial">Έναρξη Δωρεάν Δοκιμής</string>
+    <string name="cancel_anytime">Ακύρωση ανά πάσα στιγμή. Χωρίς δεσμεύσεις.</string>
+    <string name="joined_by_10k">Πάνω από 10 χιλ. επαγγελματίες εγγράφηκαν αυτόν τον μήνα</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">Επιλογή Γλώσσας</string>
+    <string name="search_language">Αναζήτηση γλώσσας</string>
+    <string name="confirm_selection">Επιβεβαίωση Επιλογής</string>
+    <string name="next">Επόμενο</string>
+    <string name="trusted_by_2m_users">ΤΗΝ ΕΜΠΙΣΤΕΥΟΝΤΑΙ ΠΑΝΩ ΑΠΟ 2 ΕΚΑΤ. ΧΡΗΣΤΕΣ</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">Ηχείο</string>
+    <string name="microphone">Μικρόφωνο</string>
+    <string name="cleaning_tips">Συμβουλές Καθαρισμού</string>
+    <string name="_2_steps_recommended">Συνιστώνται 2 βήματα</string>
+    <string name="turn_volume_to_maximum">Γυρίστε την ένταση στο μέγιστο</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">Γυρίστε την ένταση του τηλεφώνου σας στο μέγιστο, κάτι που βοηθά στον καθαρισμό και την αποτελεσματικότητα.</string>
+    <string name="speaker_should_facing_down">Το ηχείο πρέπει να κοιτάζει προς τα κάτω</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">Το ηχείο του τηλεφώνου σας πρέπει πάντα να είναι στραμμένο προς τα κάτω κατά τη διάρκεια της διαδικασίας καθαρισμού, αυτό θα βοηθήσει επίσης στην απομάκρυνση κάθε σταγόνας νερού.</string>
+    <string name="clean_the_microphone_carefully">Καθαρίστε το Μικρόφωνο προσεκτικά</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">Η βρωμιά και η σκόνη μπορούν να φράξουν το μικρόφωνο, μειώνοντας την απόδοση. Χρησιμοποιήστε έναν φυσητήρα σκόνης ή μια οδοντογλυφίδα για να αφαιρέσετε προσεκτικά τα υπολείμματα και να διατηρήσετε τον ήχο καθαρό.</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">Χρησιμοποιήστε μια οδοντογλυφίδα για να αφαιρέσετε τη σκόνη ή τη βρωμιά προσεκτικά.</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">Εισαγάγετε απαλά την άκρη μιας οδοντογλυφίδας στην οπή του μικροφώνου, στρίψτε την ελαφρά και τραβήξτε την έξω. Επαναλάβετε μέχρι να καθαρίσει. Μην σπρώχνετε πολύ βαθιά για να αποφύγετε ζημιά στο τηλέφωνό σας. Ξεκινήστε υπό γωνία, εισχωρώντας λίγο πιο πέρα από το εσωτερικό χείλος. Αποφύγετε να πιέζετε ευθεία προς τα κάτω, καθώς μπορεί να τρυπήσει το μικρόφωνο. Εάν νιώσετε ένα "κλικ", έχετε πάει πολύ βαθιά. Κινηθείτε αργά και προσεκτικά.</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">Αφαίρεση Νερού</string>
+    <string name="cleaning_dots">ΚΑΘΑΡΙΣΜΟΣ…</string>
+    <string name="please_wait_complete">Παρακαλώ περιμένετε μέχρι να ολοκληρωθεί η διαδικασία για καλύτερο αποτέλεσμα</string>
+    <string name="high_frequency_sound_active">ΕΝΕΡΓΟΣ ΗΧΟΣ ΥΨΗΛΗΣ ΣΥΧΝΟΤΗΤΑΣ</string>
+    <string name="sponsored">ΧΟΡΗΓΟΥΜΕΝΟ</string>
+    <string name="premium_upgrade">Premium Αναβάθμιση</string>
+    <string name="remove_ads">ΑΦΑΙΡΕΣΗ ΔΙΑΦΗΜΙΣΕΩΝ</string>
+    <string name="stop_cleaning">Διακοπή Καθαρισμού</string>
+    <string name="safe_to_stop">ΑΣΦΑΛΕΣ ΝΑ ΣΤΑΜΑΤΗΣΕΤΕ ΑΝΑ ΠΑΣΑ ΣΤΙΓΜΗ</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">Χειροκίνητος καθαρισμός</string>
+    <string name="front">Εμπρός</string>
+    <string name="ear">Ακουστικό</string>
+    <string name="hz">Hz</string>
+    <string name="frequency">ΣΥΧΝΟΤΗΤΑ</string>
+    <string name="start_cleaning">Έναρξη Καθαρισμού</string>
+    <string name="_0_hz">0 Hz</string>
+    <string name="_520_hz">520 Hz</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">Κανονική</string>
+    <string name="strong">Ισχυρή</string>
+    <string name="select_cleaning_intensity">ΕΠΙΛΕΞΤΕ ΕΝΤΑΣΗ ΚΑΘΑΡΙΣΜΟΥ</string>
+    <string name="vibrating_high_frequency">Δόνηση σε υψηλή συχνότητα για</string>
+    <string name="eject_dust_moisture">Αποβολή σκόνης &amp; υγρασίας</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">ΕΝΤΑΣΗ ΡΟΗΣ ΑΕΡΑ</string>
+    <string name="medium">Μεσαία</string>
+    <string name="low">Χαμηλή</string>
+    <string name="med">ΜΕΣ</string>
+    <string name="high">ΥΨΗΛ</string>
+    <string name="boost">Ενίσχυση</string>
+    <string name="remove_water_dust_instantly">Άμεση αφαίρεση νερού &amp; σκόνης</string>
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">Λειτουργήστε για 2-3 λεπτά με διαφορετικά επίπεδα συχνότητας για να έχετε το επιθυμητό αποτέλεσμα.</string>
+    <string name="pro">PRO</string>
+    <string name="_1_weekly_320_00">1 εβδομαδιαία • 3,20 €</string>
+    <string name="_320_00">3,20 €</string>
+    <string name="week">/ ΕΒΔΟΜΑΔΑ</string>
+    <string name="_1_monthly_420_00">1 μηνιαία • 4,20 €</string>
+    <string name="_420_00">4,20 €</string>
+    <string name="_12_month_1_700_00">12 μήνες • 17,00 €</string>
+    <string name="_32_60">0,32 €</string>
+    <string name="settings">Ρυθμίσεις</string>
+    <string name="general">ΓΕΝΙΚΑ</string>
+    <string name="english">Αγγλικά</string>
+    <string name="rate_us">Βαθμολογήστε μας</string>
+    <string name="share_app">Κοινοποίηση εφαρμογής</string>
+    <string name="feedback">Σχόλια</string>
+    <string name="unlock_premium">Ξεκλείδωμα Premium</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">Αποκτήστε βαθύτερες λειτουργίες καθαρισμού και αφαιρέστε όλες τις διαφημίσεις για πάντα.</string>
+    <string name="upgrade_now">Αναβάθμιση Τώρα</string>
+    <string name="more">ΠΕΡΙΣΣΟΤΕΡΑ</string>
+    <string name="privacy_policy">Πολιτική Απορρήτου</string>
+    <string name="check_app_update">Έλεγχος για ενημέρωση</string>
+    <string name="manage_subscription">Διαχείριση συνδρομής</string>
+    <string name="restore_purchase">Μεταφορά αγορών</string>
+    <string name="test_speaker">Έλεγχος Ηχείου</string>
+    <string name="check_your_speaker">Ελέγξτε το ηχείο σας</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[Κάντε κλικ στο παρακάτω κουμπί αναπαραγωγής &\nελέγξτε την ποιότητα του ηχείου σας]]></string>
+    <string name="volume_boost">Ενίσχυση Έντασης</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+    <string name="vibrating_high_frequency_clean"><![CDATA[Δόνηση σε υψηλή συχνότητα για\nΑποβολή σκόνης & υγρασίας]]></string>
+    <string name="united_states">Ηνωμένες Πολιτείες</string>
+    <string name="clean_your_phone_instantly">Καθαρίστε το τηλέφωνό σας αμέσως</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">Αφαιρέστε τη σκόνη και το νερό από τα ηχεία σας με ηχητικά κύματα υψηλής συχνότητας.</string>
+    <string name="onboarding_title_1">Καθαρίστε το τηλέφωνό σας αμέσως για μια ταχύτερη και πιο ομαλή εμπειρία</string>
+    <string name="onboarding_desc_1">Αφαιρέστε τη σκόνη και το νερό από τα ηχεία σας με ηχητικά κύματα υψηλής συχνότητας.</string>
+    <string name="onboarding_title_2">Αφαιρέστε γρήγορα το νερό και τη σκόνη για καθαρό ήχο</string>
+    <string name="onboarding_desc_2">Αφαιρέστε αμέσως το παγιδευμένο νερό και τη σκόνη για να επαναφέρετε δυνατό, καθαρό και κρυστάλλινο ήχο ηχείου.</string>
+    <string name="onboarding_title_3">Προσφέροντας μια εξαιρετική εμπειρία ήχου στο τηλέφωνό σας</string>
+    <string name="onboarding_desc_3">Νιώστε κάθε ρυθμό με κρυστάλλινη ποιότητα ήχου. Απολαύστε καθηλωτική μουσική, καθαρές κλήσεις και βελτιωμένη απόδοση ήχου απευθείας από το smartphone σας.</string>
+    <string name="onboarding_title_4">Χρησιμοποιήστε το αυτόματο για γρήγορο καθαρισμό ή το χειροκίνητο για να ρυθμίσετε τη συχνότητα</string>
+    <string name="onboarding_desc_4">Επιλέξτε τον αυτόματο καθαρισμό για γρήγορη βελτιστοποίηση ή μεταβείτε στη χειροκίνητη λειτουργία για να ρυθμίσετε με ακρίβεια τη συχνότητα όπως θέλετε για καλύτερη απόδοση ήχου.</string>
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">Ηνωμένες Πολιτείες</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">Βιετνάμ</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">Νότια Κορέα</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">Ινδονησία</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">Ινδία</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">Ισπανία</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">Γαλλία</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">Γερμανία</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">Ιαπωνία</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">Δανία</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">Ελλάδα</string>
+</resources>

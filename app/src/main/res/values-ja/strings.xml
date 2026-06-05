@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">スピーカークリーナー 水抜き</string>
+    <string name="hello_blank_fragment">こんにちは、空白のフラグメント</string>
+
+    <string name="upgrade_diwali_bundle">🚀 ディワリバンドルにアップグレード</string>
+    <string name="limited_time_offer">期間限定オファー</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">今すぐ報酬を受け取りましょう！ 🔥 お見逃しなく！</string>
+    <string name="upgrade">アップグレード</string>
+    <string name="maybe_later">後で</string>
+    <string name="text_with_the_unknown">未知とのテキスト</string>
+    <string name="horror_sounds">ホラーサウンド</string>
+    <string name="eerie_ambient_noises">不気味な環境音</string>
+    <string name="loading">読み込み中...</string>
+    <string name="install">インストール</string>
+    <string name="home">ホーム</string>
+    <string name="tips">ヒント</string>
+    <string name="speaker_cleaner">スピーカークリーナー</string>
+    <string name="eject_water">水抜き</string>
+
+    <string name="start">スタート</string>
+    <string name="tap_to_remove_water">タップして水を抜く</string>
+    <string name="remove_water_desc">音量を最大にし、スマートフォンの画面を下に向けて置いてください。</string>
+    <string name="cleaning_modes">クリーニングモード</string>
+    <string name="auto_cleaner">自動クリーナー</string>
+    <string name="auto_cleaner_desc">特定の周波数を使用</string>
+    <string name="vibrate_cleaner">振動クリーナー</string>
+    <string name="vibrate_cleaner_desc">強力な触覚フィードバック</string>
+    <string name="blower">ブロワー</string>
+    <string name="blower_desc">連続的な空気の押し出し</string>
+    <string name="volume_level">音量レベル</string>
+    <string name="volume_hint">最良の結果を得るには最大に設定してください</string>
+    <string name="advertisement_space">広告スペース</string>
+    <string name="ad">広告</string>
+
+    <string name="speaker_cleaner_pro">スピーカークリーナー Pro</string>
+    <string name="unlock_maximum_audio">オーディオ性能を最大限に引き出す</string>
+    <string name="remove_all_ads">すべての広告を削除</string>
+    <string name="enjoy_uninterrupted">途切れのないクリーニング体験をお楽しみください</string>
+    <string name="powerful_cleaning_mode">強力クリーニングモード</string>
+    <string name="deep_resonance">頑固なほこりや水のための深い共振</string>
+    <string name="maximum_volume_boost">最大ボリュームブースト</string>
+    <string name="enhance_sound_output">音出力を最大200%向上</string>
+    <string name="quick_30s_clean">30秒クイッククリーン</string>
+    <string name="fast_and_efficient">迅速かつ効率的なメンテナンスサイクル</string>
+    <string name="weekly">週間</string>
+    <string name="monthly">月間</string>
+    <string name="yearly">年間</string>
+    <string name="_3_day_free_trial">3日間の無料トライアル</string>
+    <string name="start_free_trial">無料トライアルを開始</string>
+    <string name="cancel_anytime">いつでも解約可能。縛りなし。</string>
+    <string name="joined_by_10k">今月、1万人以上のプロフェッショナルが参加しました</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">言語を選択</string>
+    <string name="search_language">言語を検索</string>
+    <string name="confirm_selection">選択を確認</string>
+    <string name="next">次へ</string>
+    <string name="trusted_by_2m_users">200万人以上のユーザーから信頼されています</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">スピーカー</string>
+    <string name="microphone">マイク</string>
+    <string name="cleaning_tips">クリーニングのヒント</string>
+    <string name="_2_steps_recommended">2つのステップを推奨</string>
+    <string name="turn_volume_to_maximum">音量を最大にする</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">スマートフォンの音量を最大にすると、効果的かつ徹底的にクリーニングするのに役立ちます。</string>
+    <string name="speaker_should_facing_down">スピーカーを下に向ける必要があります</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">クリーニングプロセス中は、スマートフォンのスピーカーを常に下に向けておく必要があります。これにより、水滴をしっかりと排出できます。</string>
+    <string name="clean_the_microphone_carefully">マイクを慎重に掃除する</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">ゴミやほこりがマイクに詰まると、性能が低下することがあります。ダストブロワーや爪楊枝を使って慎重にゴミを取り除き、音声をクリアに保ちましょう。</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">爪楊枝を使ってほこりや汚れを慎重に取り除きます。</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">爪楊枝の先端をマイクの穴にそっと差し込み、軽くひねるようにして引き出します。綺麗になるまで繰り返してください。スマートフォンを傷つけないよう、深く押し込みすぎないでください。内側のフチを少し超える程度に斜めから差し込み始めます。マイクを突き破る恐れがあるため、真下に強く押さないでください。もし奥でカチッとした感触があった場合は、押し込みすぎです。ゆっくりと慎重に動かしてください。</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">水抜き</string>
+    <string name="cleaning_dots">クリーニング中…</string>
+    <string name="please_wait_complete">より良い効果を得るために、プロセスが完了するまでお待ちください</string>
+    <string name="high_frequency_sound_active">高周波サウンドが作動中</string>
+    <string name="sponsored">スポンサー広告</string>
+    <string name="premium_upgrade">プレミアムアップグレード</string>
+    <string name="remove_ads">広告を非表示</string>
+    <string name="stop_cleaning">クリーニングを停止</string>
+    <string name="safe_to_stop">いつでも安全に停止可能</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">手動クリーナー</string>
+    <string name="front">フロント</string>
+    <string name="ear">イヤピース</string>
+    <string name="hz">Hz</string>
+    <string name="frequency">周波数</string>
+    <string name="start_cleaning">クリーニングを開始</string>
+    <string name="_0_hz">0 Hz</string>
+    <string name="_520_hz">520 Hz</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">標準</string>
+    <string name="strong">強力</string>
+    <string name="select_cleaning_intensity">クリーニング強度を選択</string>
+    <string name="vibrating_high_frequency">高周波で振動して</string>
+    <string name="eject_dust_moisture">ほこりや水分を排出します</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">気流強度</string>
+    <string name="medium">中</string>
+    <string name="low">低</string>
+    <string name="med">中</string>
+    <string name="high">高</string>
+    <string name="boost">ブースト</string>
+    <string name="remove_water_dust_instantly">水とほこりを瞬時に除去</string>
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">お好みの結果を得るために、異なる周波数レベルで2〜3分間実行してください。</string>
+    <string name="pro">PRO</string>
+    <string name="_1_weekly_320_00">1週間 • ¥320</string>
+    <string name="_320_00">¥320</string>
+    <string name="week">/ 週</string>
+    <string name="_1_monthly_420_00">1ヶ月 • ¥420</string>
+    <string name="_420_00">¥420</string>
+    <string name="_12_month_1_700_00">12ヶ月 • ¥1,700</string>
+    <string name="_32_60">¥32</string>
+    <string name="settings">設定</string>
+    <string name="general">一般</string>
+    <string name="english">英語</string>
+    <string name="rate_us">アプリを評価</string>
+    <string name="share_app">アプリを共有</string>
+    <string name="feedback">フィードバック</string>
+    <string name="unlock_premium">プレミアムをアンロック</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">より深いクリーニングモードを利用し、すべての広告を永久に削除します。</string>
+    <string name="upgrade_now">今すぐアップグレード</string>
+    <string name="more">その他</string>
+    <string name="privacy_policy">プライバシーポリシー</string>
+    <string name="check_app_update">アプリのアップデートを確認</string>
+    <string name="manage_subscription">サブスクリプションの管理</string>
+    <string name="restore_purchase">購入を復元</string>
+    <string name="test_speaker">スピーカーテスト</string>
+    <string name="check_your_speaker">スピーカーをチェック</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[下の再生ボタンをクリックして、\nスピーカーの品質をチェックしてください]]></string>
+    <string name="volume_boost">ボリュームブースト</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+    <string name="vibrating_high_frequency_clean"><![CDATA[高周波で振動して\nほこりや水分を排出します]]></string>
+    <string name="united_states">アメリカ合衆国</string>
+    <string name="clean_your_phone_instantly">スマートフォンを瞬時にクリーニング</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">高周波音波でスピーカーからほこりと水を取り除きます。</string>
+    <string name="onboarding_title_1">スマートフォンを瞬時にクリーニングして、より高速でスムーズな体験を</string>
+    <string name="onboarding_desc_1">高周波音波でスピーカーからほこりと水を取り除きます。</string>
+    <string name="onboarding_title_2">クリアなサウンドのために水とほこりを素早く除去</string>
+    <string name="onboarding_desc_2">内部に入り込んだ水やほこりを瞬時に除去し、大音量でメリハリのある、クリスタルクリアなスピーカー音質を復元します。</string>
+    <string name="onboarding_title_3">スマートフォンに格別なオーディオ体験をお届け</string>
+    <string name="onboarding_desc_3">クリスタルクリアな音質で、あらゆるビートを体感してください。スマートフォンから直接、没入感のある音楽、スムーズな通話、強化されたオーディオ性能をお楽しみいただけます。</string>
+    <string name="onboarding_title_4">素早いクリーニングには自動モードを、周波数の微調整には手動モードを</string>
+    <string name="onboarding_desc_4">素早い最適化には自動クリーニングを、好みに合わせて周波数を細かくチューニングしてより良い音響性能を得るには手動モードを選択してください。</string>
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">アメリカ合衆国</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">ベトナム</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">大韓民国</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">インドネシア</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">インド</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">スペイン</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">フランス</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">ドイツ</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">日本</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">デンマーク</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">ギリシャ</string>
+</resources>

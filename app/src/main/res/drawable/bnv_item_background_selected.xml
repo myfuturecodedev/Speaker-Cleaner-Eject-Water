@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pill background - designed to wrap icon and text -->
+    <item
+        android:top="@dimen/_8sdp"
+        android:bottom="@dimen/_16sdp"
+        android:left="@dimen/_6sdp"
+        android:right="@dimen/_6sdp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <corners android:radius="@dimen/_12sdp" />
+        </shape>
+    </item>
+
+    <!-- Bottom Indicator Bar -->
+    <item
+        android:gravity="bottom|center_horizontal"
+        android:bottom="@dimen/_4sdp"
+        android:height="@dimen/_3sdp"
+        android:width="@dimen/_22sdp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bnv_active" />
+            <corners android:radius="@dimen/_2sdp" />
+        </shape>
+    </item>
+</layer-list>

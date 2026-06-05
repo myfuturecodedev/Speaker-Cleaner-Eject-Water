@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Højttalerrenser Udskub Vand</string>
+    <string name="hello_blank_fragment">Hej blankt fragment</string>
+
+    <string name="upgrade_diwali_bundle">🚀 Opgrader Diwali-pakke</string>
+    <string name="limited_time_offer">TIDSBEGRÆNSET TILBUD</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">Hent din belønning nu! 🔥 Gå ikke glip af det!</string>
+    <string name="upgrade">Opgrader</string>
+    <string name="maybe_later">Måske senere</string>
+    <string name="text_with_the_unknown">Tekst med det ukendte</string>
+    <string name="horror_sounds">Gyserlyde</string>
+    <string name="eerie_ambient_noises">Uhyggelig baggrundsstøj</string>
+    <string name="loading">Indlæser...</string>
+    <string name="install">Installer</string>
+    <string name="home">Hjem</string>
+    <string name="tips">Tips</string>
+    <string name="speaker_cleaner">Højttalerrenser</string>
+    <string name="eject_water">Udskub vand</string>
+
+    <string name="start">START</string>
+    <string name="tap_to_remove_water">Tryk for at fjerne vand</string>
+    <string name="remove_water_desc">Sørg for, at din lydstyrke er på maksimum, og placer telefonen med forsiden nedad.</string>
+    <string name="cleaning_modes">Rensemetoder</string>
+    <string name="auto_cleaner">Automatisk rensning</string>
+    <string name="auto_cleaner_desc">Bruger specifikke frekvenser</string>
+    <string name="vibrate_cleaner">Vibrationsrensning</string>
+    <string name="vibrate_cleaner_desc">Kraftig haptisk feedback</string>
+    <string name="blower">Blæser</string>
+    <string name="blower_desc">Kontinuerligt lufttryk</string>
+    <string name="volume_level">Lydstyrkeniveau</string>
+    <string name="volume_hint">Indstil til maksimum for det bedste resultat</string>
+    <string name="advertisement_space">Annonceplads</string>
+    <string name="ad">ANNONCE</string>
+
+    <string name="speaker_cleaner_pro">Højttalerrenser Pro</string>
+    <string name="unlock_maximum_audio">Lås op for maksimal lydydelse</string>
+    <string name="remove_all_ads">Fjern alle annoncer</string>
+    <string name="enjoy_uninterrupted">Nyd en uafbrudt renseoplevelse</string>
+    <string name="powerful_cleaning_mode">Kraftfuld rensemetode</string>
+    <string name="deep_resonance">Dyb resonans til genstridigt støv og vand</string>
+    <string name="maximum_volume_boost">Maksimalt lydstyrkeboot</string>
+    <string name="enhance_sound_output">Forbedre lydoutput med op til 200%</string>
+    <string name="quick_30s_clean">Hurtig 30s rensning</string>
+    <string name="fast_and_efficient">Hurtig og effektiv vedligeholdelsescyklus</string>
+    <string name="weekly">Ugentlig</string>
+    <string name="monthly">Månedlig</string>
+    <string name="yearly">Årlig</string>
+    <string name="_3_day_free_trial">3 DAGES GRATIS PRØVEPERIODE</string>
+    <string name="start_free_trial">Start gratis prøveperiode</string>
+    <string name="cancel_anytime">Afmeld når som helst. Ingen binding.</string>
+    <string name="joined_by_10k">Mere end 10.000 professionelle har tilsluttet sig denne måned</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">Vælg sprog</string>
+    <string name="search_language">Søg efter sprog</string>
+    <string name="confirm_selection">Bekræft valg</string>
+    <string name="next">Næste</string>
+    <string name="trusted_by_2m_users">BETROET AF OVER 2 MIO. BRUGERE</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">Højttaler</string>
+    <string name="microphone">Mikrofon</string>
+    <string name="cleaning_tips">Rengøringstips</string>
+    <string name="_2_steps_recommended">2 trin anbefales</string>
+    <string name="turn_volume_to_maximum">Skru op til maksimal lydstyrke</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">Skru lydstyrken på din telefon op til maksimum, hvilket hjælper med at rengøre effektivt.</string>
+    <string name="speaker_should_facing_down">Højttaleren skal vende nedad</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">Din telefons højttaler skal altid vende nedad under rengøringsprocessen, dette vil også hjælpe med at fjerne alle vanddråber.</string>
+    <string name="clean_the_microphone_carefully">Rengør mikrofonen forsigtigt</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">Snavs og støv kan tilstoppe mikrofonen og reducere ydeevnen. Brug en støvblæser eller en tandstik til forsigtigt at fjerne snavs og holde lyden klar.</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">Brug en tandstik til forsigtigt at fjerne støv eller snavs.</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">Før forsigtigt spidsen af en tandstik ind i mikrofonhullet, drej den let og træk den ud. Gentag indtil det er rent. Skub ikke for dybt for at undgå at beskadige din telefon. Start i en vinkel, og indsæt lige forbi den indre kant. Undgå at trykke lige ned, da det kan punktere mikrofonen. Hvis du mærker et ryk, er du gået for vidt. Bevæg dig langsomt og forsigtigt.</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">Vandfjernelse</string>
+    <string name="cleaning_dots">RENSER…</string>
+    <string name="please_wait_complete">Vent venligst indtil processen er fuldført for et bedre resultat</string>
+    <string name="high_frequency_sound_active">HØJFREKVENT LYD AKTIV</string>
+    <string name="sponsored">SPONSORERET</string>
+    <string name="premium_upgrade">Premium-opgradering</string>
+    <string name="remove_ads">FJERN ANNONCER</string>
+    <string name="stop_cleaning">Stop rensning</string>
+    <string name="safe_to_stop">KAN STOPPES NÅR SOM HELST</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">Manuel rensning</string>
+    <string name="front">Front</string>
+    <string name="ear">Øretelefon</string>
+    <string name="hz">Hz</string>
+    <string name="frequency">FREKVENS</string>
+    <string name="start_cleaning">Start rensning</string>
+    <string name="_0_hz">0 Hz</string>
+    <string name="_520_hz">520 Hz</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">Normal</string>
+    <string name="strong">Kraftig</string>
+    <string name="select_cleaning_intensity">VÆLG RENSEINTENSITET</string>
+    <string name="vibrating_high_frequency">Vibrerer ved høj frekvens for at</string>
+    <string name="eject_dust_moisture">Udskubbe støv og fugt</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">LUFTSTRØMSINTENSITET</string>
+    <string name="medium">Medium</string>
+    <string name="low">Lav</string>
+    <string name="med">MED</string>
+    <string name="high">HØJ</string>
+    <string name="boost">Boost</string>
+    <string name="remove_water_dust_instantly">Fjern vand og støv øjeblikkeligt</string>
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">Kør i 2-3 minutter med forskellige frekvensniveauer for at opnå det ønskede resultat.</string>
+    <string name="pro">PRO</string>
+    <string name="_1_weekly_320_00">1 ugentligt • 320,00 kr.</string>
+    <string name="_320_00">320,00 kr.</string>
+    <string name="week">/ UGE</string>
+    <string name="_1_monthly_420_00">1 månedligt • 420,00 kr.</string>
+    <string name="_420_00">420,00 kr.</string>
+    <string name="_12_month_1_700_00">12 måneder • 1.700,00 kr.</string>
+    <string name="_32_60">32,60 kr.</string>
+    <string name="settings">Indstillinger</string>
+    <string name="general">GENERELT</string>
+    <string name="english">Engelsk</string>
+    <string name="rate_us">Bedøm os</string>
+    <string name="share_app">Del appen</string>
+    <string name="feedback">Feedback</string>
+    <string name="unlock_premium">Lås op for Premium</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">Få mere dybdegående rensemetoder og slip for annoncer for altid.</string>
+    <string name="upgrade_now">Opgrader nu</string>
+    <string name="more">MÈRE</string>
+    <string name="privacy_policy">Privatlivspolitik</string>
+    <string name="check_app_update">Søg efter app-opdatering</string>
+    <string name="manage_subscription">Administrer abonnement</string>
+    <string name="restore_purchase">Gendan køb</string>
+    <string name="test_speaker">Test højttaler</string>
+    <string name="check_your_speaker">Tjek din højttaler</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[Klik på afspilningsknappen nedenfor for at\ntjekke din højttalers kvalitet]]></string>
+    <string name="volume_boost">Lydstyrkeboot</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+    <string name="vibrating_high_frequency_clean"><![CDATA[Vibrerer ved høj frekvens for at\nudskubbe støv og fugt]]></string>
+    <string name="united_states">USA</string>
+    <string name="clean_your_phone_instantly">Rengør din telefon øjeblikkeligt</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">Fjern støv og vand fra dine højttalere med højfrekvente lydbølger.</string>
+    <string name="onboarding_title_1">Rengør din telefon øjeblikkeligt for en hurtigere og mere jævn oplevelse</string>
+    <string name="onboarding_desc_1">Fjern støv og vand fra dine højttalere med højfrekvente lydbølger.</string>
+    <string name="onboarding_title_2">Fjern hurtigt vand og støv for en klar lyd</string>
+    <string name="onboarding_desc_2">Fjern indespærret vand og støv øjeblikkeligt for at genoprette en høj, sprød og krystalklar højttalerlyd.</string>
+    <string name="onboarding_title_3">Leverer en enestående lydoplevelse til din telefon</string>
+    <string name="onboarding_desc_3">Mærk hvert eneste beat med krystalklar lydkvalitet. Nyd medrivende musik, klare opkald og forbedret lydydelse direkte på din smartphone.</string>
+    <string name="onboarding_title_4">Brug automatisk for hurtig rensning eller manuel for at justere frekvensen</string>
+    <string name="onboarding_desc_4">Vælg automatisk rensning for hurtig optimering, eller skift til manuel tilstand for at finjustere frekvensen på din egen måde for bedre lydydelse.</string>
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">USA</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">Vietnam</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">Sydkorea</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">Indonesien</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">Indien</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">Spanien</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">Frankrig</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">Tyskland</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">Japan</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">Danmark</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">Grækenland</string>
+</resources>

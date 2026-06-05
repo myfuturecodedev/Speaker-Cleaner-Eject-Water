@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">스피커 클리너 물 빼기</string>
+    <string name="hello_blank_fragment">안녕하세요 빈 프래그먼트</string>
+
+    <string name="upgrade_diwali_bundle">🚀 디والی 번들로 업그레이드</string>
+    <string name="limited_time_offer">한정 기간 혜택</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">지금 보상을 받으세요! 🔥 놓치지 마세요!</string>
+    <string name="upgrade">업그레이드</string>
+    <string name="maybe_later">나중에</string>
+    <string name="text_with_the_unknown">미지와의 텍스트</string>
+    <string name="horror_sounds">공포 사운드</string>
+    <string name="eerie_ambient_noises">으스스한 주변 소음</string>
+    <string name="loading">로딩 중...</string>
+    <string name="install">설치</string>
+    <string name="home">홈</string>
+    <string name="tips">팁</string>
+    <string name="speaker_cleaner">스피커 클리너</string>
+    <string name="eject_water">물 빼기</string>
+
+    <string name="start">시작</string>
+    <string name="tap_to_remove_water">눌러서 물 제거하기</string>
+    <string name="remove_water_desc">볼륨이 최대 상태인지 확인하고 휴대폰 화면을 아래로 향하게 놓아주세요.</string>
+    <string name="cleaning_modes">클리닝 모드</string>
+    <string name="auto_cleaner">자동 클리너</string>
+    <string name="auto_cleaner_desc">특정 주파수 사용</string>
+    <string name="vibrate_cleaner">진동 클리너</string>
+    <string name="vibrate_cleaner_desc">강력한 햅틱 피드백</string>
+    <string name="blower">송풍기</string>
+    <string name="blower_desc">지속적인 공기 배출</string>
+    <string name="volume_level">볼륨 레벨</string>
+    <string name="volume_hint">최상의 결과를 위해 최대로 설정하세요</string>
+    <string name="advertisement_space">광고 공간</string>
+    <string name="ad">광고</string>
+
+    <string name="speaker_cleaner_pro">스피커 클리너 Pro</string>
+    <string name="unlock_maximum_audio">최대 오디오 성능 잠금 해제</string>
+    <string name="remove_all_ads">모든 광고 제거</string>
+    <string name="enjoy_uninterrupted">끊김 없는 클리닝 경험을 즐기세요</string>
+    <string name="powerful_cleaning_mode">강력한 클리닝 모드</string>
+    <string name="deep_resonance">잘 빠지지 않는 먼지 &amp; 물을 위한 깊은 공명</string>
+    <string name="maximum_volume_boost">최대 볼륨 부스트</string>
+    <string name="enhance_sound_output">사운드 출력을 최대 200% 향상</string>
+    <string name="quick_30s_clean">30초 빠른 클리닝</string>
+    <string name="fast_and_efficient">빠르고 효율적인 유지관리 사이클</string>
+    <string name="weekly">주간</string>
+    <string name="monthly">월간</string>
+    <string name="yearly">연간</string>
+    <string name="_3_day_free_trial">3일 무료 체험</string>
+    <string name="start_free_trial">무료 체험 시작</string>
+    <string name="cancel_anytime">언제든 취소 가능. 약정 없음.</string>
+    <string name="joined_by_10k">이번 달에 1만 명 이상의 전문가가 가입했습니다</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">언어 선택</string>
+    <string name="search_language">언어 검색</string>
+    <string name="confirm_selection">선택 확인</string>
+    <string name="next">다음</string>
+    <string name="trusted_by_2m_users">200만 명 이상의 사용자가 신뢰함</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">스피커</string>
+    <string name="microphone">마이크</string>
+    <string name="cleaning_tips">클리닝 팁</string>
+    <string name="_2_steps_recommended">2단계 방법 권장</string>
+    <string name="turn_volume_to_maximum">볼륨을 최대로 높이세요</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">휴대폰 볼륨을 최대로 높이면 효과적이고 철저하게 클리닝하는 데 도움이 됩니다.</string>
+    <string name="speaker_should_facing_down">스피커가 아래를 향해야 합니다</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">클리닝 프로세스가 진행되는 동안 휴대폰 스피커는 항상 아래를 향해 있어야 물방울을 완벽하게 배출하는 데 도움이 됩니다.</string>
+    <string name="clean_the_microphone_carefully">마이크를 조심스럽게 청소하세요</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">이물질과 먼지가 마이크를 막으면 성능이 저하될 수 있습니다. 먼지 송풍기나 이쑤시개를 사용하여 이물질을 조심스럽게 제거하고 오디오를 깨끗하게 유지하세요.</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">이쑤시개를 사용하여 먼지나 이물질을 조심스럽게 제거하세요.</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">이쑤시개 끝을 마이크 구멍에 살며시 넣고 가볍게 돌린 뒤 빼내세요. 깨끗해질 때까지 반복합니다. 휴대폰이 손상되지 않도록 너무 깊숙이 밀어 넣지 마세요. 안쪽 테두리를 살짝 지나는 느낌으로 비스듬히 넣기 시작합니다. 마이크가 뚫릴 위험이 있으므로 수직으로 곧게 누르지 마십시오. 만약 안쪽에서 걸리는 느낌이 든다면 너무 깊이 들어간 것입니다. 천천히 그리고 조심스럽게 움직이세요.</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">물 제거</string>
+    <string name="cleaning_dots">클리닝 중…</string>
+    <string name="please_wait_complete">더 나은 결과를 위해 프로세스가 완료될 때까지 잠시만 기다려 주세요</string>
+    <string name="high_frequency_sound_active">고주파 사운드 작동 중</string>
+    <string name="sponsored">스폰서 광고</string>
+    <string name="premium_upgrade">프리미엄 업그레이드</string>
+    <string name="remove_ads">광고 제거</string>
+    <string name="stop_cleaning">클리닝 중지</string>
+    <string name="safe_to_stop">언제든 안전하게 중지 가능</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">수동 클리너</string>
+    <string name="front">전면</string>
+    <string name="ear">리시버</string>
+    <string name="hz">Hz</string>
+    <string name="frequency">주파수</string>
+    <string name="start_cleaning">클리닝 시작</string>
+    <string name="_0_hz">0 Hz</string>
+    <string name="_520_hz">520 Hz</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">일반</string>
+    <string name="strong">강력</string>
+    <string name="select_cleaning_intensity">클리닝 강도 선택</string>
+    <string name="vibrating_high_frequency">고주파로 진동하여</string>
+    <string name="eject_dust_moisture">먼지와 수분을 배출합니다</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">공기 흐름 강도</string>
+    <string name="medium">중간</string>
+    <string name="low">낮음</string>
+    <string name="med">중간</string>
+    <string name="high">높음</string>
+    <string name="boost">부스트</string>
+    <string name="remove_water_dust_instantly">물 &amp; 먼지 즉시 제거</string>
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">원하는 결과를 얻으려면 다양한 주파수 레벨로 2~3분간 실행하세요.</string>
+    <string name="pro">PRO</string>
+    <string name="_1_weekly_320_00">1주 주간 • ₩320</string>
+    <string name="_320_00">₩320</string>
+    <string name="week">/ 주</string>
+    <string name="_1_monthly_420_00">1개월 월간 • ₩420</string>
+    <string name="_420_00">₩420</string>
+    <string name="_12_month_1_700_00">12개월 • ₩1,700</string>
+    <string name="_32_60">₩32</string>
+    <string name="settings">설정</string>
+    <string name="general">일반</string>
+    <string name="english">영어</string>
+    <string name="rate_us">앱 평가하기</string>
+    <string name="share_app">앱 공유하기</string>
+    <string name="feedback">피드백</string>
+    <string name="unlock_premium">프리미엄 해제</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">더 깊은 클리닝 모드를 이용하고 모든 광고를 영구적으로 제거하세요.</string>
+    <string name="upgrade_now">지금 업그레이드</string>
+    <string name="more">더 보기</string>
+    <string name="privacy_policy">개인정보 처리방침</string>
+    <string name="check_app_update">앱 업데이트 확인</string>
+    <string name="manage_subscription">구독 관리</string>
+    <string name="restore_purchase">구매 복원</string>
+    <string name="test_speaker">스피커 테스트</string>
+    <string name="check_your_speaker">스피커 상태 확인</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[아래 재생 버튼을 클릭하여\n스피커 음질을 확인해 보세요]]></string>
+    <string name="volume_boost">볼륨 부스트</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+    <string name="vibrating_high_frequency_clean"><![CDATA[고주파로 진동하여\n먼지 및 수분을 배출합니다]]></string>
+    <string name="united_states">미국</string>
+    <string name="clean_your_phone_instantly">휴대폰 즉시 클리닝</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">고주파 음파로 스피커의 먼지와 물을 제거하세요.</string>
+    <string name="onboarding_title_1">더 빠르고 부드러운 사용 환경을 위해 휴대폰을 즉시 클리닝하세요</string>
+    <string name="onboarding_desc_1">고주파 음파로 스피커의 먼지와 물을 제거하세요.</string>
+    <string name="onboarding_title_2">선명한 소리를 위해 물과 먼지를 빠르게 제거</string>
+    <string name="onboarding_desc_2">내부에 갇힌 수분과 먼지를 즉시 배출하여 크고 선명한 크리스탈 음질로 스피커를 복원합니다.</string>
+    <string name="onboarding_title_3">휴대폰에 선사하는 탁월한 오디오 경험</string>
+    <string name="onboarding_desc_3">맑고 투명한 음질로 모든 비트를 느껴보세요. 스마트폰에서 직접 몰입감 넘치는 음악, 매끄러운 통화, 향상된 오디오 성능을 즐길 수 있습니다.</string>
+    <string name="onboarding_title_4">빠른 클리닝에는 자동 모드를, 주파수 변경에는 수동 모드를 사용하세요</string>
+    <string name="onboarding_desc_4">빠른 최적화를 위해 자동 클리닝을 선택하거나, 수동 모드로 전환하여 나만의 방식대로 주파수를 세밀하게 조정하고 사운드 성능을 높여보세요.</string>
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">미국</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">베트남</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">대한민국</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">인도네시아</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">인도</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">스페인</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">프랑스</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">독일</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">일본</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">덴마크</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">그리스</string>
+</resources>

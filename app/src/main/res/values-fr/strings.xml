@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nettoyeur de Haut-parleur Éjecter l\'Eau</string>
+    <string name="hello_blank_fragment">Bonjour fragment vide</string>
+
+    <string name="upgrade_diwali_bundle">🚀 Améliorer le pack Diwali</string>
+    <string name="limited_time_offer">OFFRE À DURÉE LIMITÉE</string>
+    <string name="_01_30">(01:30)</string>
+    <string name="blue_flame_dra">BLUE FLAME DRA</string>
+    <string name="claim_your_reward_now_don_t_miss_out">Réclamez votre récompense maintenant ! 🔥 Ne la ratez pas !</string>
+    <string name="upgrade">Améliorer</string>
+    <string name="maybe_later">Plus tard</string>
+    <string name="text_with_the_unknown">Texte avec l\'inconnu</string>
+    <string name="horror_sounds">Sons d\'horreur</string>
+    <string name="eerie_ambient_noises">Bruits d\'ambiance étranges</string>
+    <string name="loading">Chargement...</string>
+    <string name="install">Installer</string>
+    <string name="home">Accueil</string>
+    <string name="tips">Conseils</string>
+    <string name="speaker_cleaner">Nettoyeur de Haut-parleur</string>
+    <string name="eject_water">Éjecter l\'Eau</string>
+
+    <string name="start">DÉMARRER</string>
+    <string name="tap_to_remove_water">Appuyez pour éjecter l\'eau</string>
+    <string name="remove_water_desc">Assurez-vous que le volume est au maximum et placez le téléphone face vers le bas.</string>
+    <string name="cleaning_modes">Modes de nettoyage</string>
+    <string name="auto_cleaner">Nettoyeur automatique</string>
+    <string name="auto_cleaner_desc">Utilise des fréquences spécifiques</string>
+    <string name="vibrate_cleaner">Nettoyeur par vibration</string>
+    <string name="vibrate_cleaner_desc">Fort retour haptique</string>
+    <string name="blower">Souffleur</string>
+    <string name="blower_desc">Poussée d\'air continue</string>
+    <string name="volume_level">Niveau du volume</string>
+    <string name="volume_hint">Réglez au maximum pour de meilleurs résultats</string>
+    <string name="advertisement_space">Espace publicitaire</string>
+    <string name="ad">PUB</string>
+
+    <string name="speaker_cleaner_pro">Nettoyeur de Haut-parleur Pro</string>
+    <string name="unlock_maximum_audio">Débloquez les performances audio maximales</string>
+    <string name="remove_all_ads">Supprimer toutes les publicités</string>
+    <string name="enjoy_uninterrupted">Profitez d\'une expérience de nettoyage sans interruption</string>
+    <string name="powerful_cleaning_mode">Mode de nettoyage puissant</string>
+    <string name="deep_resonance">Résonance profonde pour la poussière et l\'eau tenaces</string>
+    <string name="maximum_volume_boost">Amplification maximale du volume</string>
+    <string name="enhance_sound_output">Améliorez la sortie sonore jusqu\'à 200%</string>
+    <string name="quick_30s_clean">Nettoyage rapide en 30s</string>
+    <string name="fast_and_efficient">Cycle de maintenance rapide et efficace</string>
+    <string name="weekly">Hebdomadaire</string>
+    <string name="monthly">Mensuel</string>
+    <string name="yearly">Annuel</string>
+    <string name="_3_day_free_trial">ESSAI GRATUIT DE 3 JOURS</string>
+    <string name="start_free_trial">Commencer l\'essai gratuit</string>
+    <string name="cancel_anytime">Annulez à tout moment. Sans engagement.</string>
+    <string name="joined_by_10k">Plus de 10k professionnels ont rejoint ce mois-ci</string>
+
+    <!-- UI Flow Strings -->
+    <string name="choose_language">Choisir la langue</string>
+    <string name="search_language">Rechercher une langue</string>
+    <string name="confirm_selection">Confirmer la sélection</string>
+    <string name="next">Suivant</string>
+    <string name="trusted_by_2m_users">APPROUVÉ PAR PLUS DE 2M D\'UTILISATEURS</string>
+
+    <!-- Tips Section Strings -->
+    <string name="speaker">Haut-parleur</string>
+    <string name="microphone">Microphone</string>
+    <string name="cleaning_tips">Conseils de nettoyage</string>
+    <string name="_2_steps_recommended">2 étapes recommandées</string>
+    <string name="turn_volume_to_maximum">Mettre le volume au maximum</string>
+    <string name="turn_the_volume_of_your_phone_to_maximum_which_helps_to_clean_and_effectively">Mettez le volume de votre téléphone au maximum, ce qui aide à nettoyer en profondeur et efficacement.</string>
+    <string name="speaker_should_facing_down">Le haut-parleur doit être orienté vers le bas</string>
+    <string name="your_phone_speaker_should_always_be_facing_down_while_cleaning_process_this_will_also_help_to_detect_every_single_water_drops">Le haut-parleur de votre téléphone doit toujours être orienté vers le bas pendant le processus de nettoyage, cela aidera également à évacuer chaque goutte d\'eau.</string>
+    <string name="clean_the_microphone_carefully">Nettoyer le microphone avec soin</string>
+    <string name="dirt_and_dust_can_clog_the_microphone_reducing_performance_use_a_dust_blower_or_a_toothpick_to_carefully_remove_debris_and_keep_audio_clear">La saleté et la poussière peuvent boucher le microphone, réduisant ainsi les performances. Utilisez un souffleur de poussière ou un cure-dent pour retirer délicatement les débris et garder un son clair.</string>
+    <string name="use_a_toothpick_to_remove_dust_or_dirt_carefully">Utilisez un cure-dent pour enlever la poussière ou la saleté avec soin.</string>
+    <string name="gently_insert_the_tip_of_a_toothpick_into_the_microphone_hole_twist_it_lightly_and_pull_it_out_repeat_until_clean_do_not_push_too_deep_to_avoid_damage_your_phone_start_at_an_angle_inserting_just_past_the_inner_rim_avoid_pressing_straight_down_as_it_can_puncture_the_microphone_if_you_feel_a_pop_you_ve_gone_too_far_move_slowly_and_carefully">Insérez délicatement la pointe d\'un cure-dent dans l\'orifice du microphone, tournez-la légèrement et retirez-la. Répétez jusqu\'à ce que ce soit propre. N\'enfoncez pas trop profondément pour éviter d\'endommager votre téléphone. Commencez en biais, en insérant juste après le bord intérieur. Évitez d\'appuyer verticalement, car cela pourrait perforer le microphone. Si vous sentez un déclic, vous êtes allé trop loin. Agissez lentement et prudemment.</string>
+
+    <!-- Water Removal Strings -->
+    <string name="water_removal">Élimination de l\'eau</string>
+    <string name="cleaning_dots">NETTOYAGE…</string>
+    <string name="please_wait_complete">Veuillez patienter jusqu\'à la fin du processus para obtenir un meilleur résultat</string>
+    <string name="high_frequency_sound_active">SON HAUTE FRÉQUENCE ACTIF</string>
+    <string name="sponsored">SPONSORISÉ</string>
+    <string name="premium_upgrade">Version Premium</string>
+    <string name="remove_ads">SUPPRIMER LES PUBS</string>
+    <string name="stop_cleaning">Arrêter le nettoyage</string>
+    <string name="safe_to_stop">SÛR À ARRÊTER À TOUT MOMENT</string>
+
+    <!-- Manual Cleaner Strings -->
+    <string name="manual_cleaner">Nettoyeur manuel</string>
+    <string name="front">Avant</string>
+    <string name="ear">Écouteur</string>
+    <string name="hz">Hz</string>
+    <string name="frequency">FRÉQUENCE</string>
+    <string name="start_cleaning">Démarrer le nettoyage</string>
+    <string name="_0_hz">0 Hz</string>
+    <string name="_520_hz">520 Hz</string>
+
+    <!-- Vibrate Cleaner Strings -->
+    <string name="normal">Normal</string>
+    <string name="strong">Fort</string>
+    <string name="select_cleaning_intensity">SÉLECTIONNER L\'INTENSITÉ DE NETTOYAGE</string>
+
+    <string name="vibrating_high_frequency">Vibre à haute fréquence pour</string>
+    <string name="eject_dust_moisture">Éjecter la poussière et l\'humidité</string>
+
+    <!-- Blower Strings -->
+    <string name="airflow_intensity">INTENSITÉ DU FLUX D\'AIR</string>
+    <string name="medium">Moyen</string>
+    <string name="low">Faible</string>
+    <string name="med">MED</string>
+    <string name="high">HAUT</string>
+    <string name="boost">Boost</string>
+    <string name="remove_water_dust_instantly">Élimine l\'eau et la poussière instantanément</string>
+
+    <string name="run_2_3_minutes_with_different_frequency_levels_to_get_desired_result">Laissez tourner 2 à 3 minutes avec différents niveaux de fréquence pour obtenir le résultat souhaité.</string>
+    <string name="pro">PRO</string>
+    <string name="_1_weekly_320_00">1 par semaine • 3,20 €</string>
+    <string name="_320_00">3,20 €</string>
+    <string name="week">/ SEMAINE</string>
+    <string name="_1_monthly_420_00">1 par mois • 4,20 €</string>
+    <string name="_420_00">4,20 €</string>
+    <string name="_12_month_1_700_00">12 mois • 17,00 €</string>
+    <string name="_32_60">0,32 €</string>
+    <string name="settings">Paramètres</string>
+    <string name="general">GÉNÉRAL</string>
+    <string name="english">Anglais</string>
+    <string name="rate_us">Nous évaluer</string>
+    <string name="share_app">Partager l\'application</string>
+    <string name="feedback">Commentaires</string>
+    <string name="unlock_premium">Débloquer la version Premium</string>
+    <string name="get_deeper_cleaning_modes_and_remove_all_ads_forever">Obtenez des modes de nettoyage plus profonds et supprimez définitivement les publicités.</string>
+    <string name="upgrade_now">Améliorer maintenant</string>
+    <string name="more">PLUS</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="check_app_update">Vérifier les mises à jour</string>
+    <string name="manage_subscription">Gérer l\'abonnement</string>
+    <string name="restore_purchase">Restaurer l\'achat</string>
+    <string name="test_speaker">Tester le haut-parleur</string>
+    <string name="check_your_speaker">Vérifiez votre haut-parleur</string>
+    <string name="click_on_below_play_button_amp_ncheck_your_speaker_quality"><![CDATA[Cliquez sur le bouton de lecture ci-dessous et\nvérifiez la qualité de votre haut-parleur]]></string>
+    <string name="volume_boost">Amplification du volume</string>
+    <string name="_80">80%</string>
+    <string name="_0">0%</string>
+    <string name="_50">50%</string>
+    <string name="_100">100%</string>
+<!--    <string name="vibrating_at_high_frequency_to_neject_dust_amp_moisture"><![CDATA[Vibre à haute fréquence pour\nÉjecter la poussière & l'humidité]]></string>-->
+    <string name="vibrating_high_frequency_clean">Vibre à haute fréquence pour\nÉjecter la poussière &amp; l\'humidité</string>
+    <string name="united_states">États-Unis</string>
+    <string name="clean_your_phone_instantly">Nettoyez votre téléphone instantanément</string>
+    <string name="remove_dust_and_water_from_your_speakers_with_high_frequency_sound_waves">Éliminez la poussière et l\'eau de vos haut-parleurs avec des ondes sonores haute fréquence.</string>
+    <string name="onboarding_title_1">Nettoyez votre téléphone instantanément pour une expérience plus rapide et fluide</string>
+    <string name="onboarding_desc_1">Éliminez la poussière et l\'eau de vos haut-parleurs avec des ondes sonores haute fréquence.</string>
+    <string name="onboarding_title_2">Éliminez rapidement l\'eau et la poussière pour un son clair</string>
+    <string name="onboarding_desc_2">Éliminez instantanément l\'eau et la poussière piégées pour restaurer un son de haut-parleur puissant, nét et cristallin.</string>
+    <string name="onboarding_title_3">Offrez une expérience audio exceptionnelle à votre téléphone</string>
+    <string name="onboarding_desc_3">Ressentez chaque rythme avec une qualité sonore cristalline. Profitez d\'une musique immersive, d\'appels fluides et de performances audio améliorées directement depuis votre smartphone.</string>
+    <string name="onboarding_title_4">Utilisez le mode auto pour un nettoyage rapide ou manuel pour ajuster la fréquence</string>
+    <string name="onboarding_desc_4">Choisissez le nettoyage automatique pour une optimisation rapide, ou passez en mode manuel pour affiner la fréquence à votre guise pour de meilleures performances sonores.</string>
+
+    <!-- Suggested Languages Display Names -->
+    <string name="lang_name_en">English</string>
+    <string name="lang_country_us">États-Unis</string>
+    <string name="lang_name_vi">Tiếng Việt</string>
+    <string name="lang_country_vn">Vietnam</string>
+
+    <!-- Other Languages Display Names -->
+    <string name="lang_name_ko">한국어</string>
+    <string name="lang_country_kr">Corée du Sud</string>
+    <string name="lang_name_id">Indonesia</string>
+    <string name="lang_country_id">Indonésie</string>
+    <string name="lang_name_hi">हिन्दी</string>
+    <string name="lang_country_in">Inde</string>
+    <string name="lang_name_es">Español</string>
+    <string name="lang_country_es">Espagne</string>
+    <string name="lang_name_fr">Français</string>
+    <string name="lang_country_fr">France</string>
+    <string name="lang_name_de">Deutsch</string>
+    <string name="lang_country_de">Allemagne</string>
+    <string name="lang_name_ja">日本語</string>
+    <string name="lang_country_jp">Japon</string>
+    <string name="lang_name_da">Dansk</string>
+    <string name="lang_country_dk">Danemark</string>
+    <string name="lang_name_el">Ελληνικά</string>
+    <string name="lang_country_gr">Grèce</string>
+</resources>

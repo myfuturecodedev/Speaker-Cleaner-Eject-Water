@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="g1">#F867F3</color>
+    <color name="g2">#24508C</color>
+
+    <color name="primary_blue">#4D7BF3</color>
+    <color name="bg_light">#F8FAFC</color>
+    <color name="text_dark">#1E293B</color>
+    <color name="text_gray">#64748B</color>
+    <color name="red_stop">#EF4444</color>
+
+    <!-- Cleaning Modes Colors -->
+    <color name="mode_auto">#4D7BF3</color>
+    <color name="mode_vibrate">#A855F7</color>
+    <color name="mode_blower">#10B981</color>
+
+    <!-- Premium/Crown -->
+    <color name="crown_bg">#FFF7E6</color>
+    <color name="crown_icon">#FFB020</color>
+
+    <!-- Bottom Nav Colors -->
+    <color name="bnv_active">#4D7BF3</color>
+    <color name="bnv_inactive">#94A3B8</color>
+    <color name="bnv_active_bg">#F0F4FF</color>
+
+
+    <color name="bg_main">#F4F7FC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_title">#1E293B</color>
+    <color name="text_body">#64748B</color>
+    <color name="primary_blue_light">#EFF6FF</color>
+    <color name="slider_track_inactive">#E2E8F0</color>
+    <color name="badge_bg">#DBEAFE</color>
+    <color name="badge_text">#1D4ED8</color>
+</resources>

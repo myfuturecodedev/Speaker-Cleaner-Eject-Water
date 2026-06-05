@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer soft glow circle -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#E0E7FF" />
+        </shape>
+    </item>
+    <!-- Middle circle -->
+    <item
+        android:bottom="@dimen/_12sdp"
+        android:left="@dimen/_12sdp"
+        android:right="@dimen/_12sdp"
+        android:top="@dimen/_12sdp">
+        <shape android:shape="oval">
+            <solid android:color="#C7D2FE" />
+        </shape>
+    </item>
+    <!-- Inner gradient circle -->
+    <item
+        android:bottom="@dimen/_24sdp"
+        android:left="@dimen/_24sdp"
+        android:right="@dimen/_24sdp"
+        android:top="@dimen/_24sdp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="270"
+                android:endColor="#3B82F6"
+                android:startColor="#60A5FA"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>
