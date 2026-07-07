@@ -7,8 +7,8 @@ import android.view.ViewGroup
 import android.widget.FrameLayout
 import androidx.fragment.app.Fragment
 import androidx.viewbinding.ViewBinding
-import com.futurecode.scarymonstercallchat.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 
 typealias Inflate<T> = (LayoutInflater, ViewGroup?, Boolean) -> T
 

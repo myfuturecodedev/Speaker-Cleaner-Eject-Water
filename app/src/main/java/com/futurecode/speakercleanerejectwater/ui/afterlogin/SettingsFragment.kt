@@ -97,8 +97,6 @@ class SettingsFragment : BaseFragment<FragmentSettingsBinding>(FragmentSettingsB
 
         }
 
-        // --- MORE Section ---
-
         binding.rowPrivacy.setAdClickListener(requireActivity(), fullScreenAdsHelper) {
             val browserIntent = Intent(Intent.ACTION_VIEW, Uri.parse(prefManager.privacyPolicy ?: "")) // Replace with actual URL
             startActivity(browserIntent)

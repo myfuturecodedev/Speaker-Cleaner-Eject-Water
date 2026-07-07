@@ -6,8 +6,7 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import com.futurecode.speakercleanerejectwater.R
 import com.futurecode.speakercleanerejectwater.model.LanguageModel
-import com.futurecode.scarymonstercallchat.utils.PrefManager
-
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 class LanguageViewModel(application: Application) : AndroidViewModel(application) {
 
     private val prefManager = PrefManager.get(application)

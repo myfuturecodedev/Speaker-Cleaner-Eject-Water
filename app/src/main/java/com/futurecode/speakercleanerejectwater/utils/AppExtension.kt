@@ -1,4 +1,4 @@
-package com.futurecode.scarymonstercallchat.utils
+package com.futurecode.speakercleanerejectwater.utils
 
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
 import com.futurecode.speakercleanerejectwater.notification.NotificationModel

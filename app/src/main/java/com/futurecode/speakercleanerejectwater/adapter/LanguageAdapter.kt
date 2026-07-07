@@ -5,7 +5,7 @@ import android.graphics.Color
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.futurecode.scarymonstercallchat.utils.AdViewTypeManager
+import com.futurecode.speakercleanerejectwater.utils.AdViewTypeManager
 import com.futurecode.speakercleanerejectwater.R
 import com.futurecode.speakercleanerejectwater.ads.native_ad.NativeAdsHelper
 import com.futurecode.speakercleanerejectwater.databinding.ItemLanguageRowBinding

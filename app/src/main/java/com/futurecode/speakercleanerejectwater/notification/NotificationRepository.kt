@@ -1,6 +1,7 @@
 package com.futurecode.speakercleanerejectwater.notification
 
-import com.futurecode.scarymonstercallchat.utils.getNotificationListFromPrefs
+import com.futurecode.speakercleanerejectwater.utils.getNotificationListFromPrefs
+
 
 object NotificationRepository {
     val notifications = getNotificationListFromPrefs()

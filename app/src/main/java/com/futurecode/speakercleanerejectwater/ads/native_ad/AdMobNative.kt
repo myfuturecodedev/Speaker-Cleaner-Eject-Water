@@ -10,7 +10,7 @@ import android.widget.FrameLayout
 import android.widget.TextView
 
 import com.futurecode.speakercleanerejectwater.R
-import com.futurecode.scarymonstercallchat.utils.PrefManager
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 import com.google.android.gms.ads.AdListener
 import com.google.android.gms.ads.AdLoader
 import com.google.android.gms.ads.AdRequest

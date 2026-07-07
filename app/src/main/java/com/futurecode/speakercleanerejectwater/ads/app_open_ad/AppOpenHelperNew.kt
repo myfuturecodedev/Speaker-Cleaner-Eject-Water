@@ -7,8 +7,8 @@ import android.util.Log
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ProcessLifecycleOwner
-import com.futurecode.scarymonstercallchat.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 import com.google.android.gms.ads.AdError
 import com.google.android.gms.ads.AdRequest
 import com.google.android.gms.ads.FullScreenContentCallback

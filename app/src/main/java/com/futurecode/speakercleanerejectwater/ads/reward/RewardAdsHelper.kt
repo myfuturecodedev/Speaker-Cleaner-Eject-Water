@@ -4,7 +4,7 @@ import android.app.Activity
 import android.util.Log
 
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
-import com.futurecode.scarymonstercallchat.utils.PrefManager
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.utils.ProgressBarUtils
 import com.google.android.gms.ads.AdError
 import com.google.android.gms.ads.AdRequest

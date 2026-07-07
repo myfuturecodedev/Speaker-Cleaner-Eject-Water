@@ -1,4 +1,4 @@
-package com.futurecode.scarymonstercallchat.utils
+package com.futurecode.speakercleanerejectwater.utils
 
 object KeyConstants {
     const val PREF_NAME = "scary monster call &amp; chat"

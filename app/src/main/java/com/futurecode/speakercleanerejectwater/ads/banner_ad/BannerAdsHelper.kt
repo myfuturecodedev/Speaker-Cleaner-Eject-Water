@@ -6,9 +6,9 @@ import android.util.AttributeSet
 import android.util.Log
 import android.widget.ImageView
 import android.widget.LinearLayout
-import com.futurecode.scarymonstercallchat.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.R
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.utils.Utils
 import com.google.android.gms.ads.AdListener
 import com.google.android.gms.ads.AdRequest

@@ -1,4 +1,4 @@
-package com.futurecode.scarymonstercallchat.utils
+package com.futurecode.speakercleanerejectwater.utils
 
 import android.app.Activity
 import android.app.Dialog

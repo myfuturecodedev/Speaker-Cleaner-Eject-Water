@@ -1,4 +1,4 @@
-package com.futurecode.scarymonstercallchat.utils
+package com.futurecode.speakercleanerejectwater.utils
 
 enum class AppConstants {
     IS_NOTIFICATION_STARTS,

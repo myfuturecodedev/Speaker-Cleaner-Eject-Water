@@ -1,4 +1,5 @@
-package com.futurecode.scarymonstercallchat.utils
+package com.futurecode.speakercleanerejectwater.utils
+
 
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView

@@ -13,7 +13,6 @@ import com.futurecode.speakercleanerejectwater.base.BaseFragment
 import com.futurecode.speakercleanerejectwater.databinding.FragmentHomeBinding
 import com.futurecode.speakercleanerejectwater.notification.NotificationPermissionHelper
 import com.futurecode.speakercleanerejectwater.utils.Utils.setAdClickListener
-
 class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::inflate) {
 
     private val notificationPermissionHelper = NotificationPermissionHelper(this)
@@ -31,8 +30,6 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::infl
         loadNativeAds()
 
         val packageName = BuildConfig.APPLICATION_ID
-        Log.d("TAG", "onViewCreated: ${prefManager.selectedLanguage}")
-        Log.d("TAG", "onViewCreated: ${packageName}")
 
         notificationPermissionHelper.checkAndRequestPermission()
 

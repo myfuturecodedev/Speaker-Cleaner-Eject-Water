@@ -6,9 +6,9 @@ import com.facebook.ads.Ad
 import com.facebook.ads.AdError
 import com.facebook.ads.InterstitialAd
 import com.facebook.ads.InterstitialAdListener
-import com.futurecode.scarymonstercallchat.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
 import com.futurecode.speakercleanerejectwater.ads.AdInterface
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.utils.ProgressBarUtils
 import com.google.android.gms.ads.AdRequest
 import com.google.android.gms.ads.FullScreenContentCallback

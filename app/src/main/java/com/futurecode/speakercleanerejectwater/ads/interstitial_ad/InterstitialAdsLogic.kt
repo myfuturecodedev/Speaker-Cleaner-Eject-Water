@@ -1,8 +1,8 @@
 package com.futurecode.speakercleanerejectwater.ads.interstitial_ad
 
 import android.app.Activity
-import com.futurecode.scarymonstercallchat.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.utils.Utils
 object InterstitialAdsLogic {
     private var adNetworkIndex = 0

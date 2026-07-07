@@ -13,7 +13,7 @@ import com.facebook.ads.NativeAd
 import com.facebook.ads.NativeAdListener
 import com.facebook.ads.NativeAdView
 
-import com.futurecode.scarymonstercallchat.utils.PrefManager
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 import com.futurecode.speakercleanerejectwater.R
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
 import com.futurecode.speakercleanerejectwater.utils.Utils

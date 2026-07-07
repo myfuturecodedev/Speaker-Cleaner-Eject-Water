@@ -7,10 +7,11 @@ import android.content.res.Configuration
 import android.os.Bundle
 import android.util.Log
 import com.facebook.ads.AudienceNetworkAds
-import com.futurecode.scarymonstercallchat.utils.NetworkMonitor
-import com.futurecode.scarymonstercallchat.utils.PrefManager
+
 import com.futurecode.speakercleanerejectwater.ads.app_open_ad.AppOpenHelperNew
 import com.futurecode.speakercleanerejectwater.utils.JsonReadUtils
+import com.futurecode.speakercleanerejectwater.utils.NetworkMonitor
+import com.futurecode.speakercleanerejectwater.utils.PrefManager
 import com.google.android.gms.ads.MobileAds
 import java.util.Locale
 import kotlin.collections.get
