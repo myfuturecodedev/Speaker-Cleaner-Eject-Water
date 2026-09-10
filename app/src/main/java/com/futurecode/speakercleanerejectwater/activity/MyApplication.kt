@@ -58,8 +58,6 @@ class MyApplication : Application() {
         JsonReadUtils.fetchJsonData(this)
         initializeADS()
 
-
-
     }
 
     private fun setupActivityTracker() {
