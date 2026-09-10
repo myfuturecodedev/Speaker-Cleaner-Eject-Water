@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/black">
+    android:background="@color/white">
 
     <androidx.core.widget.NestedScrollView
         android:layout_width="match_parent"
@@ -85,7 +85,7 @@
             android:layout_height="@dimen/_56sdp"
             android:layout_marginStart="@dimen/_18sdp"
             android:clipToOutline="true"
-            android:scaleType="centerInside"
+            android:scaleType="fitXY"
             android:src="@drawable/splash_background"
             app:layout_constraintTop_toTopOf="@id/tvAdStatus"
             app:layout_constraintBottom_toBottomOf="@id/adBody"
@@ -102,7 +102,7 @@
             android:fontFamily="@font/inter_bold"
             android:letterSpacing="0.08"
             android:text="ADVERTISEMENT"
-            android:textColor="#A8AFBC"
+            android:textColor="@color/black"
             android:textSize="@dimen/_10ssp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toEndOf="@id/adIcon"
@@ -115,7 +115,7 @@
             android:layout_marginVertical="@dimen/_5sdp"
             android:fontFamily="@font/inter_bold"
             android:maxLines="2"
-            android:textColor="@color/white"
+            android:textColor="@color/black"
             android:textSize="@dimen/_14ssp"
             app:layout_constraintEnd_toEndOf="@id/tvAdStatus"
             app:layout_constraintStart_toStartOf="@id/tvAdStatus"
@@ -129,7 +129,7 @@
             android:layout_marginTop="@dimen/_5sdp"
             android:fontFamily="@font/inter_regular"
             android:maxLines="2"
-            android:textColor="#8E96A5"
+            android:textColor="@color/black"
             android:textSize="@dimen/_9ssp"
             android:layout_marginBottom="@dimen/_4sdp"
             app:layout_constraintBottom_toTopOf="@id/adCallToAction"

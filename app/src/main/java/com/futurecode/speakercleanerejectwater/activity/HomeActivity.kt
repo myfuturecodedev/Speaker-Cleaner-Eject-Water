@@ -91,4 +91,8 @@ class HomeActivity : BaseActivity() {
             tvTipsText.typeface = if (!isHomeSelected) Typeface.DEFAULT_BOLD else Typeface.DEFAULT
         }
     }
+
+    override fun onSupportNavigateUp(): Boolean {
+        return navController?.navigateUp() ?: super.onSupportNavigateUp()
+    }
 }

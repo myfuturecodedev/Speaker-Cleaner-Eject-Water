@@ -95,14 +95,21 @@ class SplashFragment : BaseFragment<FragmentSplashBinding>(FragmentSplashBinding
     }
 
     private fun checkNavigation() {
-        if (prefManager.isOnboardingDone) {
-            (activity as? MainActivity)?.goToMain()
-        }else if (prefManager.isLanguageSelectedFirstTime){
-            findNavController().navigate(R.id.action_splashFragment_to_onBoardingFragment)
-        }
-        else {
-            findNavController().navigate(R.id.action_splashFragment_to_languageFragment)
-        }
+//        if (prefManager.isOnboardingDone) {
+//            (activity as? MainActivity)?.goToMain()
+//        }else if (prefManager.isLanguageSelectedFirstTime){
+//            findNavController().navigate(R.id.action_splashFragment_to_onBoardingFragment)
+//        }
+//        else {
+//            findNavController().navigate(R.id.action_splashFragment_to_languageFragment)
+//        }
+
+
+        if (!isAdded) return
+        findNavController().navigate(
+            R.id.action_splashFragment_to_languageFragment,
+            Bundle().apply { putString("from", "auth") }
+        )
     }
 
     override fun onDestroy() {

@@ -3,8 +3,11 @@ package com.futurecode.speakercleanerejectwater.ads.ads_new
 
 import android.app.Activity
 import android.view.View
+import com.bumptech.glide.Glide
+import com.futurecode.speakercleanerejectwater.R
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
 import com.futurecode.speakercleanerejectwater.databinding.ItemOnboardingNativeAdBinding
+import com.futurecode.speakercleanerejectwater.utils.Utils
 
 import com.google.android.gms.ads.AdListener
 import com.google.android.gms.ads.AdLoader

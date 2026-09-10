@@ -60,4 +60,22 @@
 
     </LinearLayout>
 
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/progressBar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_6sdp"
+        android:layout_marginHorizontal="@dimen/_20sdp"
+        android:max="100"
+        android:progress="0"
+        android:indeterminate="true"
+        app:trackThickness="@dimen/_6sdp"
+        app:trackCornerRadius="@dimen/_10sdp"
+        app:trackColor="#221B3D"
+        app:indicatorColor="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="@dimen/_10sdp"/>
+
 </androidx.constraintlayout.widget.ConstraintLayout>

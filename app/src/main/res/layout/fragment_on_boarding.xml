@@ -59,7 +59,7 @@
         android:layout_marginHorizontal="@dimen/_16sdp"
         android:fontFamily="sans-serif-medium"
         android:text="@string/next"
-        android:layout_marginBottom="@dimen/_40sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
         android:textAllCaps="false"
         android:textColor="#FFFFFF"
         android:textSize="@dimen/_14ssp"

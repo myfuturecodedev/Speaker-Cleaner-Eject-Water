@@ -12,8 +12,8 @@ android {
         applicationId = "com.futurecode.speakercleanerejectwater"
         minSdk = 24
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.0.2"
+        versionCode = 3
+        versionName = "1.0.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -48,12 +48,12 @@ dependencies {
     implementation(libs.firebase.crashlytics)
     implementation(libs.androidx.navigation.fragment.ktx)
     implementation(libs.androidx.navigation.ui.ktx)
+    implementation(libs.play.services.ads)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 
     implementation("com.facebook.android:audience-network-sdk:6.21.0")
-    implementation("com.google.android.gms:play-services-ads:23.6.0")
     implementation("com.google.ads.mediation:facebook:6.16.0.0")
     implementation("com.intuit.sdp:sdp-android:1.1.1")
     implementation("com.intuit.ssp:ssp-android:1.1.1")
@@ -87,6 +87,5 @@ dependencies {
     //firebase analytics
     implementation("com.google.firebase:firebase-analytics")
     implementation(platform("com.google.firebase:firebase-bom:34.13.0"))
-
 
 }

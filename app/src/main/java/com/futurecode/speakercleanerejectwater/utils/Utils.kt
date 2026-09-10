@@ -13,6 +13,7 @@ import android.graphics.Typeface
 import android.net.Uri
 import android.os.Build
 import android.util.DisplayMetrics
+import android.view.LayoutInflater
 import android.view.View
 import android.view.WindowManager
 import android.widget.NumberPicker
@@ -21,10 +22,13 @@ import androidx.annotation.ColorRes
 import androidx.browser.customtabs.CustomTabsIntent
 import androidx.core.content.ContextCompat
 import androidx.core.view.WindowInsetsControllerCompat
+import androidx.fragment.app.Fragment
 import com.futurecode.speakercleanerejectwater.R
 import com.futurecode.speakercleanerejectwater.activity.MyApplication
 import com.futurecode.speakercleanerejectwater.ads.AdInterface
 import com.futurecode.speakercleanerejectwater.ads.interstitial_ad.FullScreenAdsHelper
+import com.futurecode.speakercleanerejectwater.ads.reward.RewardAdsHelper
+import com.futurecode.speakercleanerejectwater.databinding.DialogPremiumAdBinding
 import com.futurecode.speakercleanerejectwater.model.Promo
 import com.google.gson.Gson
 
@@ -317,6 +321,38 @@ object Utils {
             // false = light text/icons (for dark backgrounds)
             isAppearanceLightStatusBars = !isLightStatusIcon
         }
+    }
+
+    fun Fragment.showRewardAdDialog(
+        onRewardEarned: () -> Unit,
+        onRewardNotEarned: () -> Unit = {}
+    ) {
+        if (!isAdded || view == null) {
+            onRewardNotEarned()
+            return
+        }
+
+        val dialog = BaseDialog(requireActivity(), R.style.TransparentDialog)
+        val binding = DialogPremiumAdBinding.inflate(LayoutInflater.from(requireContext()))
+        dialog.setCancelable(false)
+        dialog.bind(binding) {
+            btnYes.setOnClickListener {
+                dialog.dismiss()
+                RewardAdsHelper(requireActivity()).showRewardAds { rewardEarned ->
+                    if (rewardEarned && view != null) {
+                        onRewardEarned()
+                    } else {
+                        onRewardNotEarned()
+                    }
+                }
+            }
+
+            btnNo.setOnClickListener {
+                dialog.dismiss()
+                onRewardNotEarned()
+            }
+        }
+        dialog.show()
     }
 
 }

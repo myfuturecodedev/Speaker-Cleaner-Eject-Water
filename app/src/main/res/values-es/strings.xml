@@ -57,7 +57,7 @@
     <string name="choose_language">Seleccionar idioma</string>
     <string name="search_language">Buscar idioma</string>
     <string name="confirm_selection">Confirmar selección</string>
-    <string name="next">Siguiente</string>
+    <string name="next">Siguiente </string>
     <string name="trusted_by_2m_users">CONFIADO POR MÁS DE 2M DE USUARIOS</string>
 
     <!-- Tips Section Strings -->
@@ -180,4 +180,32 @@
     <string name="lang_country_dk">Dinamarca</string>
     <string name="lang_name_el">Ελληνικά</string>
     <string name="lang_country_gr">Grecia</string>
+
+    <string name="not_now">Ahora no</string>
+    <string name="watch_ad">Ver anuncio</string>
+    <string name="start_speaker_cleaning">¡INICIAR LIMPIEZA DE ALTAVOCES!</string>
+    <string name="unlock_speaker_cleaner_effects">Mira un anuncio corto para desbloquear las frecuencias premium del Limpiador de Altavoces y Eyector de Agua. ¡Elimina el agua atrapada, limpia el polvo profundo y repara el sonido de tu teléfono al instante!</string>
+    <!-- Questionnaire Strings -->
+    <string name="back">Back</string>
+    <string name="next_arrow">NEXT  →</string>
+    <string name="questionnaire_water_title_line_1">Is There Water</string>
+    <string name="questionnaire_water_title_line_2">Inside Your Phone?</string>
+    <string name="questionnaire_water_description">Let\'s check if your speaker\nmay have trapped water.</string>
+    <string name="questionnaire_option_phone_wet">Yes, My Phone Got Wet\nRecently</string>
+    <string name="questionnaire_option_just_checking">No, Just Checking\nMy Speaker</string>
+    <string name="questionnaire_speaker_title_line_1">Are You Hearing Any</string>
+    <string name="questionnaire_speaker_title_line_2">Speaker Problems?</string>
+    <string name="questionnaire_speaker_description">Select the issue you\'re experiencing.</string>
+    <string name="questionnaire_option_muffled_sound">Muffled Sound</string>
+    <string name="questionnaire_option_water_noise">Water Noise</string>
+    <string name="questionnaire_option_low_volume">Low Volume</string>
+    <string name="questionnaire_option_crackling_sound">Crackling Sound</string>
+    <string name="questionnaire_option_sounds_fine">Everything Sounds Fine</string>
+    <string name="questionnaire_source_title_line_1">How Did Water</string>
+    <string name="questionnaire_source_title_line_2">Reach Your Phone?</string>
+    <string name="questionnaire_source_description">This helps us choose the best\ncleaning mode.</string>
+    <string name="questionnaire_option_dropped_water">Dropped in Water</string>
+    <string name="questionnaire_option_used_rain">Used in Rain</string>
+    <string name="questionnaire_option_near_pool">Near Swimming Pool</string>
+    <string name="questionnaire_option_not_sure">Not Sure</string>
 </resources>

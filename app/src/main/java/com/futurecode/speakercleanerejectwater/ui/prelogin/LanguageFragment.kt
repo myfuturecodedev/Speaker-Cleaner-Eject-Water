@@ -20,9 +20,12 @@ class LanguageFragment : BaseFragment<FragmentLanguageBinding>(FragmentLanguageB
 
     private val viewModel: LanguageViewModel by viewModels()
     private lateinit var languageAdapter: LanguageAdapter
+    private var from = ""
+
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        from = arguments?.getString("from") ?: ""
 
         setupRecyclerView()
         setupSearchPipeline()
@@ -83,14 +86,25 @@ class LanguageFragment : BaseFragment<FragmentLanguageBinding>(FragmentLanguageB
                 // 2. Refresh application configuration locale context strings
                 MyApplication.setLocale(requireContext())
 
-                // 3. Force completely clean restart target to apply language mutations globally
-                val intent = Intent(requireActivity(), MainActivity::class.java)
-                intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-                startActivity(intent)
+//                // 3. Force completely clean restart target to apply language mutations globally
+//                val intent = Intent(requireActivity(), MainActivity::class.java)
+//                intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+//                startActivity(intent)
+//
+//                // Kill current hosting activity container cleanly
+//                requireActivity().finish()
 
-                // Kill current hosting activity container cleanly
-                requireActivity().finish()
+
+                if (from == SOURCE_AUTH) {
+                    findNavController().navigate(R.id.action_languageFragment_to_onBoardingFragment)
+                } else {
+                    findNavController().navigateUp()
+                }
             }
         }
+    }
+
+    private companion object {
+        const val SOURCE_AUTH = "auth"
     }
 }

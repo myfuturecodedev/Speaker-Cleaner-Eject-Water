@@ -57,7 +57,7 @@
     <string name="choose_language">언어 선택</string>
     <string name="search_language">언어 검색</string>
     <string name="confirm_selection">선택 확인</string>
-    <string name="next">다음</string>
+    <string name="next">다음 </string>
     <string name="trusted_by_2m_users">200만 명 이상의 사용자가 신뢰함</string>
 
     <!-- Tips Section Strings -->
@@ -180,4 +180,32 @@
     <string name="lang_country_dk">덴마크</string>
     <string name="lang_name_el">Ελληνικά</string>
     <string name="lang_country_gr">그리스</string>
+
+    <string name="not_now">나중에</string>
+    <string name="watch_ad">광고 시청</string>
+    <string name="start_speaker_cleaning">스피커 클리닝 시작하기!</string>
+    <string name="unlock_speaker_cleaner_effects">짧은 광고를 보고 프리미엄 스피커 클리너 및 수분 배출 주파수를 잠금 해제하세요. 갇힌 물기를 제거하고 깊은 먼지를 청소하여 휴대폰 소리를 즉시 고쳐보세요!</string>
+    <!-- Questionnaire Strings -->
+    <string name="back">Back</string>
+    <string name="next_arrow">NEXT  →</string>
+    <string name="questionnaire_water_title_line_1">Is There Water</string>
+    <string name="questionnaire_water_title_line_2">Inside Your Phone?</string>
+    <string name="questionnaire_water_description">Let\'s check if your speaker\nmay have trapped water.</string>
+    <string name="questionnaire_option_phone_wet">Yes, My Phone Got Wet\nRecently</string>
+    <string name="questionnaire_option_just_checking">No, Just Checking\nMy Speaker</string>
+    <string name="questionnaire_speaker_title_line_1">Are You Hearing Any</string>
+    <string name="questionnaire_speaker_title_line_2">Speaker Problems?</string>
+    <string name="questionnaire_speaker_description">Select the issue you\'re experiencing.</string>
+    <string name="questionnaire_option_muffled_sound">Muffled Sound</string>
+    <string name="questionnaire_option_water_noise">Water Noise</string>
+    <string name="questionnaire_option_low_volume">Low Volume</string>
+    <string name="questionnaire_option_crackling_sound">Crackling Sound</string>
+    <string name="questionnaire_option_sounds_fine">Everything Sounds Fine</string>
+    <string name="questionnaire_source_title_line_1">How Did Water</string>
+    <string name="questionnaire_source_title_line_2">Reach Your Phone?</string>
+    <string name="questionnaire_source_description">This helps us choose the best\ncleaning mode.</string>
+    <string name="questionnaire_option_dropped_water">Dropped in Water</string>
+    <string name="questionnaire_option_used_rain">Used in Rain</string>
+    <string name="questionnaire_option_near_pool">Near Swimming Pool</string>
+    <string name="questionnaire_option_not_sure">Not Sure</string>
 </resources>
