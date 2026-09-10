@@ -59,6 +59,7 @@ class MyApplication : Application() {
         initializeADS()
 
 
+
     }
 
     private fun setupActivityTracker() {
